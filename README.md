@@ -1,5 +1,22 @@
-# Energy Without Barriers — NYC Offline Toolkit
+# Energy Without Barriers — NYC Offline Toolkit v0.95 beta
 
-Upload all seven app files in this folder to the root of a public GitHub repository. Enable Pages (Settings → Pages → Deploy from a branch → main → /(root)). Open the published HTTPS URL and wait for the offline-ready message. On iPhone add to Home Screen, open the installed app while online, and verify the message there too. Test in airplane mode.
+This is the multilingual beta update of the existing PWA, for the same GitHub Pages repository. It retains eight phone-script languages and six scenarios, calculator, assistance navigator, both checklists, emergency contacts, utility rights and energy assistance. The full original English guides remain available in English; the other seven language guides are translated, condensed adaptations covering the main source provisions, not certified word-for-word translations. All 170 UI/resource message keys have eight language versions. Program details and translations are unverified drafts adapted from the December 2026 source package; verify with official agencies and qualified interpreters before public distribution. Do not rely on this resource as an emergency service or legal advice.
 
-For updates, change the cache version in both sw.js and app.js. Do not upload private records. Translations and official program information require independent review before public distribution. Browser storage can be cleared; retain a PDF backup.
+## Update the existing repository
+1. Extract the ZIP. Upload all nine individual files to the existing `energywithoutbarriers/offline-toolkit` repository root. Overwrite files with the same names; `translations.js` is new. Commit directly to `main` (or use a PR if desired).
+2. Keep GitHub Pages configured as `main` / `(root)` with HTTPS. Check the Actions deployment status. Do not create a new repository.
+3. Open the published HTTPS site while connected. If the old version remains visible, reload the page once deployment completes. Look for the version 0.95 beta header and offline-ready message. On an existing installed home-screen app, open it online, close it, and reopen it after the new service worker activates. If needed, remove the old home-screen shortcut and add it again from Safari. A version change may reload the app; finish or print your work before updating.
+4. On iPhone, Safari > Share > Add to Home Screen (enable Open as Web App if available). Open the installed app online and verify its offline-ready message. On Android, use your browser's install option. Test both in airplane mode with Wi-Fi disabled. Keep a printable backup because OS/browser storage can be cleared.
+5. Select each language and check the calculator, recommendations, all scenarios, both checklists, emergency and resource text, dark mode, large text and phone links. Do not dial emergency numbers during testing. Test VoiceOver/TalkBack, keyboard navigation, zoom, real clipboard, print and language preferences on actual devices.
+
+## Privacy and maintenance
+No analytics or external translation API. Only language, theme and text-size preferences are deliberately persisted locally. No financial inputs or checklist state are sent or intentionally stored. Feedback uses a user-initiated mailto link (internet/mail app needed); do not send personal information. The browser may have its own form and storage behavior.
+
+Increment the cache version in BOTH `app.js` and `sw.js` for every release, and keep the asset lists synchronized. Translations are bundled locally in `translations.js`. A new service worker precaches all seven runtime assets before activation. The source directory contains nine files including this README and the worker. Test updates on a device with v0.9 already installed. On iOS and Android, storage persistence is not guaranteed.
+
+## Verification performed for this package
+- JavaScript syntax checks (Node), manifest/HTML static validation and ZIP integrity check.
+- Chromium in-memory document: eight languages; 80 calculator inputs (five valid + five invalid per language); 48 script selections; all seven assistance choices in each language; checklist completion and reset (9 and 20 items); custom interpreter input and simulated clipboard; dark mode, text sizing, simulated preference writes, RTL and print stylesheet. No JS exceptions in the test run. Browser network navigation to the local server was blocked by the environment, so these DOM tests injected the actual scripts into an in-memory document. Real HTTP/HTTPS, device clipboard, printing, preference persistence, service worker installation and physical-device accessibility remain unverified.
+- Node simulated service worker: install asset list, cache upgrade cleanup, offline navigation and asset retrieval, and scope/method filtering. This is not a real browser offline test.
+
+Before broad release: independent language review (including Traditional Chinese/Cantonese wording), review legal and safety information/phone numbers with official sources, and real device offline testing. No claim of WCAG compliance or official agency endorsement.

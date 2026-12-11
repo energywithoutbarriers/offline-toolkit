@@ -1,3 +1,13 @@
+# v0.98.3 Practice Mode Fix Beta — targeted test addendum
+
+Date: 2026-12-10. Base: v0.98.2 complete ZIP. Original simulation only updated an inline status; it succeeded in an injected Chromium test. The user-reported live failure was not reproduced. The new UI exposes a bordered confirmation panel with a mock number, translated success message, focus management and reset control. Neither control contains or invokes a telephone or SMS link. No emergency calls or messages were placed.
+
+Executed: 282 targeted assertions passed in Chromium using the exact release HTML and script contents injected into an about:blank document, with simulated localStorage. Across 8 languages and 4 appearance modes: panel visibility, localized status, aria-expanded, focus, absence of links/forms, reset visibility and focus; additionally calculator at 6%, flashlight open/close, emergency card dialog in all 8 languages, no captured link activations and no uncaught script errors. All six JavaScript files pass Node syntax checks. The existing service worker logic was preserved and the cache version advanced in both app.js and sw.js. Cache asset parity and archive structure checked statically. This is not a full new regression suite; the historical results below refer to previous releases.
+
+Limitations: HTTP and file URL navigation were blocked by the test environment (ERR_BLOCKED_BY_ADMINISTRATOR). Real deployed browser, PWA offline installation, actual service-worker updates, VoiceOver/TalkBack, and independent translation/safety reviews remain pending. No new source verification. On actual devices, use only the practice button and verify the confirmation and reset; never dial or text 911 to test.
+
+---
+
 # v0.98.2 Accessibility & Read-Aloud Beta — testing addendum
 
 Date: 2026-12-10. Base: v0.98.1. Regression result: 627 static and injected Chromium browser-interface assertions passed, plus 29 simulated service-worker assertions (656 total). Six JavaScript files pass Node syntax checks. ZIP integrity and root file list verified at packaging. Assertions are checks of specific behavior, not 656 distinct features or independent user tests.

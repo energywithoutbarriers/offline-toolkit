@@ -22,8 +22,9 @@
  // Copy only, never initiate an emergency message. Template is deliberately left incomplete for the user.
  for(const b of document.querySelectorAll('.ewb-copy'))b.addEventListener('click',async()=>{const text=el(b.dataset.target).textContent;let ok=false;try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);ok=true}}catch{}if(!ok){const a=document.createElement('textarea');a.value=text;a.setAttribute('aria-label',tr('copy'));a.style.cssText='position:fixed;left:-9999px;top:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove();b.focus()}status('ewb-copy-status',ok?'copied':'copyError')});
  // Practice mode never touches telephone links, SMS, network APIs or device dialers.
- el('ewb-simulate').addEventListener('click',()=>status('ewb-sim-status','practiceDone'));
- el('ewb-sim-reset').addEventListener('click',()=>{delete el('ewb-sim-status').dataset.statusKey;el('ewb-sim-status').textContent=''});
+ const practiceStart=el('ewb-simulate'), practiceResult=el('ewb-sim-result'), practiceStatus=el('ewb-sim-status');
+ practiceStart.addEventListener('click',()=>{practiceResult.hidden=false;practiceStart.setAttribute('aria-expanded','true');status('ewb-sim-status','practiceDone');practiceStatus.focus()});
+ el('ewb-sim-reset').addEventListener('click',()=>{practiceStart.setAttribute('aria-expanded','false');practiceResult.hidden=true;delete practiceStatus.dataset.statusKey;practiceStatus.textContent='';practiceStart.focus()});
  const storageKey='ewb-emergency-plan-v1';
  const fields=['ewb-person','ewb-phone','ewb-meeting','ewb-building','ewb-backup'];
  const keys=['ePerson','ePhone','eMeeting','eBuilding','eBackup'];

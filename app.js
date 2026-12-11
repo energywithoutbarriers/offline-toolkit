@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id), all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const names={en:'English',es:'Español',ko:'한국어','zh-Hans':'简体中文（普通话）','yue-Hant':'繁體中文（廣東話）',bn:'বাংলা',ru:'Русский',ar:'العربية'};
 const englishNames={English:'English',Spanish:'Español',Korean:'한국어',Mandarin:'普通话',Cantonese:'廣東話',Bengali:'বাংলা',Russian:'Русский',Arabic:'العربية'};
-const locales=Object.keys(names), cacheName='ewb-toolkit-v0982-20261210-1';
+const locales=Object.keys(names), cacheName='ewb-toolkit-v0983-20261210-1';
 const assets=['index.html','app.js','translations.js','emergency.js','accessibility.js','readaloud.js','accessibility.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 function readPref(k){try{return localStorage.getItem('ewb-'+k)}catch{return null}}
 function savePref(k,v){try{localStorage.setItem('ewb-'+k,v)}catch{}}

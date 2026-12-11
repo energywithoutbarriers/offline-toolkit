@@ -1,17 +1,21 @@
 # Energy Without Barriers — NYC Offline Toolkit
 
-**v0.98.2 Accessibility & Read-Aloud Beta · December 10, 2026**
+**v0.98.3 Practice Mode Fix Beta · December 10, 2026**
 
 Every language. Every generation. Every home.
 
 An independent public health initiative. This is a controlled community beta, not an official application, eligibility determination, legal advice, emergency response service, or accessibility certification. All translations are draft translations, not independently reviewed. Localized resource guides are condensed adaptations of the English originals, not certified full translations. Verify safety and eligibility information with official providers. Keep a paper backup.
 
+## v0.98.3 practice mode improvement
+
+Practice mode displays a separate, large, labeled confirmation panel with the mock number and translated confirmation text. It never calls or texts. Reset hides the panel and returns focus to the start button. The previous small inline confirmation worked in an injected browser test; the reported live-device failure could not be reproduced. If the issue persists, check the deployed version and provide device/browser details.
+
 ## Deploy to the existing GitHub Pages repository
 
 1. Extract the ZIP. Upload all 15 individual files at the repository root of `energywithoutbarriers/offline-toolkit` (not the ZIP or a nested folder).
-2. Commit to `main` with `Release v0.98.2 Accessibility & Read-Aloud Beta`.
+2. Commit to `main` with `Fix v0.98.3 practice mode`.
 3. Check GitHub Actions for a successful Pages deployment. Keep the existing Pages source (`main`, `/ (root)`) and HTTPS.
-4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98.2 and offline readiness.
+4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98.3 and offline readiness.
 5. For existing v0.97 and earlier installations, save important work and close **all** tabs and home-screen instances of the toolkit, then reopen online. The new service worker may wait until old clients close. On v0.97 and later, use **Check for updates**, then **Apply downloaded update** if shown. An explicit apply can reload other open clients; save work in all tabs first. Do not clear browser storage just to force an update: it may erase a saved emergency plan.
 6. On iPhone use Safari's Share → Add to Home Screen; enable Open as Web App when offered. Android Chrome: menu → Install app / Add to Home screen. On desktop use the browser's install option if available. The in-app installation guide has instructions in all eight languages.
 7. Launch the installed app online; wait for the readiness status. Disconnect for a non-emergency test, close and reopen the app, then restore connectivity. A cache can be evicted or cleared; readiness is not a promise of indefinite availability.
@@ -28,7 +32,7 @@ An independent public health initiative. This is a controlled community beta, no
 - `manifest.webmanifest`, three PNG icons: installation metadata and original icons.
 - `README.md`, `VERIFICATION.md`, `TESTING.md`: deployment, source checks, tests and outstanding review.
 
-## New in v0.98.2
+## Historical v0.98.2 audio and appearance features
 
 - A single Appearance selector includes device setting, ordinary light and dark, and high-contrast light and dark. The toolbar theme shortcut now exits high contrast and updates the selector rather than silently changing a hidden preference. Device setting follows changes in system appearance. Existing stored high-contrast preferences are retained. Reset returns to the device setting. Other accessibility controls have explanatory hints.
 - Optional plain-language summaries now cover all 13 main sections plus four assistance programs (HEAP, One Shot Deal, Con Edison discounts and NYSERDA EmPower+). Full detailed guidance remains available. Localized guides remain condensed draft adaptations, not full certified translations.
@@ -36,7 +40,7 @@ An independent public health initiative. This is a controlled community beta, no
 - All 15 files must be uploaded together to the existing root. The service worker cache is versioned and includes the new readaloud.js. Storage keys for prior emergency plans and display preferences remain unchanged. The existing inline accessibility stylesheet remains embedded under the CSP; maintainers must keep the standalone CSS synchronized.
 - This is a usability update, not a new review of legal, emergency, translation, or accessibility conformance. See TESTING.md for new test results and VERIFICATION.md for previous source review.
 
-## Historical v0.98 features (appearance and speech behavior superseded by v0.98.2)
+## Historical v0.98 features (appearance and speech behavior superseded by v0.98.3)
 
 - Global Accessibility Center: four sizes (100%, 122%, 150%, 200% of base), high contrast light/dark, increased text spacing, enlarged controls, reduced motion and optional plain-language summaries for seven core sections. Full guidance is never hidden. The existing larger-text and dark-mode buttons remain; the high-contrast choice overrides the visual theme while active. Settings are local, optional, and resettable; no diagnosis is requested.
 - Optional read-aloud for eight selected public information topics. The app accepts only browser-reported local voices matching the selected language, with no remote voice fallback. Voices may be unavailable or fail even when labeled local; no guarantee of offline audio. No microphone permissions, personal plan text or automated reading. Stop cancels reading; changing language or leaving the app stops active reading. Screen readers and written text remain available.

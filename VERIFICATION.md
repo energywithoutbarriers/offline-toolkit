@@ -1,3 +1,5 @@
+v0.98.1 note: rendering-only hotfix; no new official-source or translation verification. The v0.98 verification below is retained.
+
 # Selected new disability/accessibility verification — v0.98
 
 Review date: **2026-12-10**. English source checks only. All eight new language versions are model-generated drafts, not independently reviewed; no certification, agency endorsement, medical or legal advice. This is a scoped editorial check, not a full re-audit of the inherited material.

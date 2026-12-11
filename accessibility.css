@@ -17,3 +17,8 @@ body,main,section,header,fieldset,div,label,li,h1,h2,h3,h4,a,button,legend{overf
 #ewb-light-dialog[open]{background:#fff!important;color:#111!important;letter-spacing:normal;word-spacing:normal}#ewb-light-close{background:#111!important;color:#fff!important;border-color:#111!important}
 @media(max-width:580px){.access-options{padding:8px}.two,.navgrid{grid-template-columns:minmax(0,1fr)}.toolbar>*{max-width:100%}.em-card-text{font-size:1.35em}}
 @media print{html[data-text-size]{font-size:100%}html[data-contrast] {color-scheme:light;--ink:#111;--green:#111;--paper:#fff;--bg:#fff;--muted:#333;--line:#999;--surface:#fff;--notice:#fff;--emergency:#fff;--link:#111}html[data-contrast] header{background:#fff;color:#111}.access-top,.access-options,#accessibility,.plain-summary{display:none!important}html[data-spacing=true] body{letter-spacing:normal;word-spacing:normal;line-height:1.4}}
+
+/* Legible examples in both display themes. */
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+html[data-contrast=light] header a,html[data-contrast=dark] header a{color:var(--link)}
+html[data-contrast=light] header a.access-top,html[data-contrast=dark] header a.access-top{color:var(--ink)}

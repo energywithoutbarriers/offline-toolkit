@@ -1,3 +1,13 @@
+# v0.98.1 Accessibility rendering hotfix — testing addendum
+
+Root cause: v0.98 declared `style-src 'unsafe-inline'` in its meta CSP, which blocks the linked same-origin accessibility.css. The patched document embeds that stylesheet directly under the allowed inline policy. The standalone CSS is retained as a source copy, not separately loaded.
+
+Re-ran the prior browser/static suite using the stylesheet embedded in the actual HTML, not an independently injected style tag. 603/603 assertions passed, including 90 additional assertions: embedded stylesheet presence and CSS rules (2), computed text size at four levels in eight languages (32), computed letter spacing (8), 64px minimum calculator button height (8), desktop single-column calculator reflow at maximum text size (8), computed body and header colors in both contrast modes across eight languages (32). Base font sizes measured 18, 22, 27, 36 CSS px. 28/28 service-worker simulation assertions passed with the new cache version. Total 631 assertions. All JS syntax, manifest and ZIP structure checked.
+
+Limitations: navigation to a test HTTPS origin was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR). HTML was loaded into an injected Chromium document with its embedded CSS; JS and simulated APIs were injected for regression. The CSP policy itself was inspected, not independently tested on a deployed HTTP origin. Physical devices, installed PWA updates, actual screen-reader output and WCAG conformance are still unverified. No new safety or translation audit was performed. The following is the historical v0.98 test record.
+
+---
+
 # v0.98 Accessibility & Inclusion Beta — testing record
 
 Date: 2026-12-10. Base: EWB_v0.97_Complete.zip (12 files). This release adds accessibility.js and accessibility.css (14 files total). No claim of WCAG conformance or actual physical-device testing.

@@ -1,6 +1,6 @@
 # Energy Without Barriers — NYC Offline Toolkit
 
-**v0.98 Accessibility & Inclusion Beta · December 10, 2026**
+**v0.98.1 Accessibility & Inclusion Beta · December 10, 2026**
 
 Every language. Every generation. Every home.
 
@@ -9,9 +9,9 @@ An independent public health initiative. This is a controlled community beta, no
 ## Deploy to the existing GitHub Pages repository
 
 1. Extract the ZIP. Upload all 14 individual files at the repository root of `energywithoutbarriers/offline-toolkit` (not the ZIP or a nested folder).
-2. Commit to `main` with `Release v0.98 Accessibility & Inclusion Beta`.
+2. Commit to `main` with `Release v0.98.1 Accessibility & Inclusion Beta`.
 3. Check GitHub Actions for a successful Pages deployment. Keep the existing Pages source (`main`, `/ (root)`) and HTTPS.
-4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98 and offline readiness.
+4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98.1 and offline readiness.
 5. For existing v0.97 and earlier installations, save important work and close **all** tabs and home-screen instances of the toolkit, then reopen online. The new service worker may wait until old clients close. On v0.97 and later, use **Check for updates**, then **Apply downloaded update** if shown. An explicit apply can reload other open clients; save work in all tabs first. Do not clear browser storage just to force an update: it may erase a saved emergency plan.
 6. On iPhone use Safari's Share → Add to Home Screen; enable Open as Web App when offered. Android Chrome: menu → Install app / Add to Home screen. On desktop use the browser's install option if available. The in-app installation guide has instructions in all eight languages.
 7. Launch the installed app online; wait for the readiness status. Disconnect for a non-emergency test, close and reopen the app, then restore connectivity. A cache can be evicted or cleared; readiness is not a promise of indefinite availability.
@@ -27,7 +27,7 @@ An independent public health initiative. This is a controlled community beta, no
 - `manifest.webmanifest`, three PNG icons: installation metadata and original icons.
 - `README.md`, `VERIFICATION.md`, `TESTING.md`: deployment, source checks, tests and outstanding review.
 
-## New in v0.98
+## New in v0.98 (retained in v0.98.1)
 
 - Global Accessibility Center: four sizes (100%, 122%, 150%, 200% of base), high contrast light/dark, increased text spacing, enlarged controls, reduced motion and optional plain-language summaries for seven core sections. Full guidance is never hidden. The existing larger-text and dark-mode buttons remain; the high-contrast choice overrides the visual theme while active. Settings are local, optional, and resettable; no diagnosis is requested.
 - Optional read-aloud for eight selected public information topics. The app accepts only browser-reported local voices matching the selected language, with no remote voice fallback. Voices may be unavailable or fail even when labeled local; no guarantee of offline audio. No microphone permissions, personal plan text or automated reading. Stop cancels reading; changing language or leaving the app stops active reading. Screen readers and written text remain available.
@@ -47,3 +47,6 @@ An independent public health initiative. This is a controlled community beta, no
 ## Before wider distribution
 
 Read VERIFICATION.md and TESTING.md. Test the actual deployed app on iPhone and Android with VoiceOver/TalkBack, verify offline caching and update behavior, check native downloads and print, and have qualified reviewers check translations and safety/legal content. Start with fictional test scenarios only. Do not rely on the app as an emergency dispatch or medical service. Calling/texting requires available communications; satellite features are device-dependent. Do not advertise unverified emergency functionality as guaranteed.
+
+## v0.98.1 accessibility rendering correction
+The v0.98 meta Content-Security-Policy permitted inline styles but blocked the linked accessibility.css. The controls updated preferences without applying the stylesheet. v0.98.1 embeds the exact accessibility stylesheet in index.html, retaining accessibility.css as a source copy for maintainers (both are included in the cache). Keep these copies synchronized when editing. No external style origin was added. Cache names changed in app.js and sw.js; existing storage keys remain unchanged. The original runtime functions and translations are retained; only the visible version labels and accessibility styles changed. Use Check for updates and Apply downloaded update when online; do not clear site data as that can erase plans.

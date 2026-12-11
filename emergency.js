@@ -15,7 +15,7 @@
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&light.open)closeDialog(light,'ewb-light-open')});
  window.addEventListener('pagehide',()=>{if(light.open)closeDialog(light,'ewb-light-open')});
  const langEnglish={en:'',es:'Spanish',ko:'Korean','zh-Hans':'Mandarin','yue-Hant':'Cantonese',bn:'Bengali',ru:'Russian',ar:'Arabic'};
- function renderCard(){const l=ui.value,k=el('ewb-card-type').value;const local=el('ewb-card-local');const english=k==='eInterpreter'&&langEnglish[l]?`I need an interpreter in ${langEnglish[l]}.`:tr(k,'en');el('ewb-card-en').textContent=english+(k==='eHelp'?'':'\n'+tr('eHelp','en'));local.lang=l;local.dir=l==='ar'?'rtl':'ltr';local.hidden=l==='en';local.textContent=tr(k,l)+(k==='eHelp'?'':'\n'+tr('eHelp',l))}
+ function renderCard(){const l=ui.value,k=el('ewb-card-type').value;const local=el('ewb-card-local');const english=k==='eInterpreter'&&langEnglish[l]?`I need an interpreter in ${langEnglish[l]}.`:tr(k,'en');el('ewb-card-en').textContent=english+(k==='eHelp'||k.startsWith('d')?'':'\n'+tr('eHelp','en'));local.lang=l;local.dir=l==='ar'?'rtl':'ltr';local.hidden=l==='en';local.textContent=tr(k,l)+(k==='eHelp'||k.startsWith('d')?'':'\n'+tr('eHelp',l))}
  el('ewb-card-show').addEventListener('click',()=>{renderCard();openDialog(card,'ewb-card-close')});
  el('ewb-card-close').addEventListener('click',()=>closeDialog(card,'ewb-card-show'));
  card.addEventListener('close',()=>el('ewb-card-show').focus());

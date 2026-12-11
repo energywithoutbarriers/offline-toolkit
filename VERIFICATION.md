@@ -1,3 +1,20 @@
+# Selected new disability/accessibility verification — v0.98
+
+Review date: **2026-12-10**. English source checks only. All eight new language versions are model-generated drafts, not independently reviewed; no certification, agency endorsement, medical or legal advice. This is a scoped editorial check, not a full re-audit of the inherited material.
+
+| New topic | Checked finding / limitation | Official or technical source |
+|---|---|---|
+| Backup power | NYCEM advises registration with utility providers and advance emergency planning for users of powered equipment. App advises consulting medical team/supplier about approved backup, runtime and alternate location; registration does not guarantee uninterrupted service or immediate restoration. 911 for life-threatening failure. | https://www.nyc.gov/site/em/ready/disabilities-access-functional-needs.page ; https://www.nyc.gov/site/em/ready/utility-disruptions.page ; https://www.nyc.gov/site/em/ready/be-ready-new-york.page |
+| Utility protections | NYS DPS describes safeguards for qualifying medical emergencies and eligible elderly, blind or disabled households; initial 30-day medical certification and potentially longer life-support certification. Conditions and exceptions apply; not an outage or debt waiver guarantee. | https://dps.ny.gov/node/5396 |
+| Accessible communication | Call 911 when possible, text if unable to call safely/effectively. NYC SMS supports English and Spanish and requires supported connectivity and text/data plan. 711 relay supports accessible telephone communication; it is not a substitute for immediate emergency response. | https://www.nyc.gov/site/text911/index.page ; https://portal.311.nyc.gov/article/?kanumber=KA-03309 ; https://portal.311.nyc.gov/article/?kanumber=KA-02674 |
+| Accessible preparedness | Plan support networks, accessible transportation and evacuation routes, device supplies, service animal supplies and accessible official alerts. The app offers a checklist and links, not real-time accessible transport or shelter availability. | https://www.nyc.gov/site/em/ready/disabilities-access-functional-needs.page ; https://www.nyc.gov/site/mopd/resources/how-to-prepare.page ; https://www.dhses.ny.gov/node/3511 |
+| On-device speech | SpeechSynthesisVoice.localService indicates whether the browser reports a local voice. The app filters for matching local voices and never intentionally uses a remote voice; actual offline performance and privacy behavior depend on the browser/device. | https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService |
+| Accessibility target | WCAG 2.2 AA criteria include keyboard operability, contrast, reflow, focus not obscured and minimum target size. The app aims beyond minimum on key controls but no formal conformance assessment was completed. | https://www.w3.org/TR/WCAG22/ |
+
+The new cards are user-selected communication phrases, not diagnostic assertions or clinical advice. Qualified bilingual and disability reviewers should review them before wide distribution. No emergency calls, texts, provider contacts or patient information were used during testing.
+
+---
+
 # Selected source verification record — v0.97
 
 Review date: **2026-12-10**. Scope: selected English emergency, utility rights, contact and assistance claims in the original v0.96 source and preserved in this release. Official sources consulted below. This is an editorial cross-check, not a comprehensive legal, clinical, safety or linguistic audit. No agencies were contacted. All eight language versions require independent review; non-English guides remain condensed adaptations. Links, eligibility and procedures can change. The date does not imply every sentence or outbound link was verified.

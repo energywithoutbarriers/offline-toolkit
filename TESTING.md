@@ -1,41 +1,51 @@
-# v0.97 testing record — 2026-12-10
+# v0.98 Accessibility & Inclusion Beta — testing record
 
-## Executed tests
+Date: 2026-12-10. Base: EWB_v0.97_Complete.zip (12 files). This release adds accessibility.js and accessibility.css (14 files total). No claim of WCAG conformance or actual physical-device testing.
 
-Source: original v0.96 ZIP extracted and modified in place. All original element IDs and 48 script panels were retained, the three icons are byte-identical, all internal anchors resolve, IDs are unique and all declared static localization keys exist. Eight language dictionaries contain the same 235 keys. All four JavaScript files passed `node --check`.
+## Executed checks
 
-Chromium / Playwright interface tests: **331 assertions passed**, zero recorded page errors. The environment blocked HTTP navigation to a local server (`ERR_BLOCKED_BY_ADMINISTRATOR`). Tests used an injected document and loaded the exact JS contents with a Map-backed localStorage test double; the print function and telephone-link handling were intercepted. This is not a real installed PWA or device storage test. Actual download of a generated text blob was inspected in Chromium. No calls or texts were placed.
+Chromium/Playwright interface assertions used the actual HTML/CSS/JS injected into a browser document because localhost HTTP navigation was blocked (ERR_BLOCKED_BY_ADMINISTRATOR). Local storage, clipboard, speech synthesis and print were simulated; emergency link activations were intercepted. The downloaded plan text was inspected. Actual local voice output, browser clipboard, PWA installation, storage lifetime, print and offline browser lifecycle remain unverified.
 
-| Assertion group | Count |
+| Group | Passed assertions |
 |---|---:|
-| Language and direction | 8 |
-| Installation translations | 8 |
-| Calculator cases including exact and near threshold, invalid values | 72 |
-| Calculator reset | 8 |
-| Individual scripts and all-situations views | 56 |
-| Emergency card displays | 40 |
-| Full-height white-screen light and exit in both themes | 32 |
+| Static checks (unique IDs, original IDs preserved, anchors, key parity, 48 scripts, original icons) | 7 |
+| Eight languages, direction, version and headings | 24 |
+| Calculator boundaries, invalid values, resets | 72 |
+| Phone scripts, including all-situations view | 56 |
+| Original and disability emergency cards | 96 |
+| Flashlight on/off in both contrast modes | 32 |
 | Non-dialing practice and reset | 16 |
-| Assistance selection and reset | 16 |
-| Checklist counts, check and reset | 48 |
-| Mobile reflow at 390px and larger text toggle | 16 |
-| Empty plan, save, view (escaped text), edit, download content, simulated print, delete | 7 |
-| Custom interpreter, phone link presence, feedback link, no page errors | 4 |
-| Total | 331 |
+| Application, safety and disability checklists | 48 |
+| Assistance recommendations/reset | 16 |
+| Four text sizes in eight languages | 32 |
+| Seven plain-language summaries toggle | 16 |
+| Spacing, enlarged controls, reduced motion and reset | 32 |
+| Combined maximum settings at 320 CSS px, all languages | 8 |
+| Simulated local voice selection, rejection of remote-only voice, stop | 24 |
+| Plan save/view/edit/download/print/delete | 6 |
+| Custom interpreter, copied text and phone link check | 3 |
+| Local preference value and quick text-size synchronization | 3 |
+| Keyboard entry/focus and Escape/dialog restoration | 3 |
+| Original dark mode toggle | 2 |
+| Simulated emergency SMS copy, no transmission | 2 |
+| Sample contrast (six rendered text/background pairs in each high-contrast theme, >=4.5:1) | 12 |
+| Maximum font size 36 CSS px (200% of base 18 px) | 1 |
+| Sample enlarged control >=64 CSS px | 1 |
+| No browser page errors observed | 1 |
+| **Total** | **513** |
 
-Service worker unit simulation in Node VM: **25 assertions passed**. Verified eight runtime assets added, no forced skipWaiting during install, explicit apply message, activation and prior-cache cleanup, preservation of unrelated cache, root/index/query navigation and seven asset cache hits, ignoring unrelated requests, no fetches on cache hits, failed installation does not activate/delete old cache. This does not reproduce browser service-worker lifecycle, network, caching, storage eviction or updates on actual devices.
+Service worker Node VM simulation: 28 assertions passed. Checked all ten runtime assets, staged install (no automatic skipWaiting), explicit apply message, activation and cleanup of earlier app caches only, cache-first retrieval of each asset, root/index/query navigation, no network access for cache hits, ignoring cross-origin and non-app requests, and failure not deleting old cache. This is not a real browser service-worker lifecycle test.
 
-## Release-blocking manual tests
+JavaScript syntax checks: all five JS files checked with Node. Manifest JSON, ZIP integrity and package membership checked. No emergency call, SMS or other communications were placed. The prior v0.97 test record is historical, not part of these counts.
 
-- Verify GitHub Actions deployment and version 0.97 at the existing HTTPS URL; all JS and assets load; wait for offline readiness in each installed app. Test close/reopen with airplane mode and Wi-Fi off, then restore service.
-- Test upgrade from installed v0.96, preserve fictional saved plan and preferences, close all old app tabs/instances if update waits. Test future staged update in a test branch/device before relying on it. Check Safari and Android Chrome separately.
-- Calculator: 2,000 / 119 = just below 6%; 2,000 / 120 = exactly 6% high; 2,000 / 120.01 = just above 6%; 2,500 / 250 = 10%; zero income error; reset clears both. Use fictional data.
-- Emergency screen light: on/off, both themes, landscape, large text, backgrounding, hardware Back/Escape and offline. No flash or camera. Practice button: success status only, no actual dialing or messaging. **Never call/text 911 for tests.**
-- Emergency cards and SMS copy: use Notes only, confirm bilingual text, Arabic direction, correct translations and native clipboard on phone. Verify real telephone destinations by inspecting HTML, not activating emergency links.
-- My Emergency Plan: save fictional data, reopen, edit, view, download (verify actual file), print preview (only plan), cancel export, delete, reopen and ensure data is gone. Confirm no data is transmitted. Check Safari/PWA storage and loss behavior. Delete exported test copies separately.
-- Accessibility: VoiceOver and TalkBack headings, form labels, live status, dialog entry/exit focus, keyboard Tab/Shift+Tab/Enter/Space, focus visibility, contrast, 200% text enlargement and 320px reflow, landscape and RTL. Test with older adults. Full WCAG compliance and all contrast pairs not audited. Fix critical findings before public distribution.
-- Translation and content review: obtain independent language, utility/legal and emergency safety review; document results and source date. Pilot participants use fictional scenarios and should not rely on unreviewed content in real emergencies.
+## Required physical-device / independent release checks
 
-## Feedback recording
+- Confirm deployment and v0.98 in existing installed iPhone/Android apps, check for updates and apply if shown; save work first and do not clear browser storage unnecessarily. Test online first, then airplane mode plus Wi-Fi off, close/reopen and restore connectivity afterward. Confirm all features and stored preferences, including v0.97 emergency-plan migration. Test update failure and offline readiness on a real staging deployment.
+- VoiceOver, TalkBack, NVDA and keyboard-only navigation: labels, logical heading and landmark order, language changes, actual pronunciation and live regions, focus entry and return, Escape/back, no keyboard trap, focus not obscured. Test at 200% browser zoom, OS large text, landscape, 320px, custom text spacing, forced colors, both contrast themes and every script. Test all visible text/control/focus contrast pairs; samples are not an exhaustive contrast audit. Use real users with disabilities and qualified auditors. No formal WCAG 2.2 AA audit was performed.
+- Read-aloud: verify local-language voice availability and speech output, offline behavior, stop, language changes, unsupported device messaging and privacy. Confirm no remote voice fallback and that personal plan content is not read. Some devices may have no appropriate local voices.
+- Emergency tools: use practice only; inspect actual telephone link targets without activating them. Never call or text 911 for testing. Test light exit, copy to Notes, emergency card readability, text direction, accessible contact links and both old/new preparedness checklists. Verify device-specific satellite and emergency communication limitations independently.
+- Plan: use fictional entries; view, edit, export, print, cancel export, delete and verify across reloads. Verify no personal data is transmitted. Exported files remain separate and must be deleted separately. Real browser storage may be lost or isolated.
+- Independent review of translations in all languages and English safety, legal and clinical-adjacent claims. Non-English original resource guides are condensed adaptations, and new guidance is unreviewed. Obtain qualified language/safety and disability user review before widespread promotion. Content may change; verify with providers.
+- Accessibility settings: all combinations, reset, persistence, browser storage blocked, no diagnosis required. Plain mode adds summaries only to seven core sections; it does not simplify every sentence. No audio guarantee. Written content remains available.
 
-Device / browser / OS | Version | Language | Task | Expected | Actual | Pass/fail | Severity | Reproduction steps. Do not record personal information. Email feedback is opt-in and needs connectivity; avoid private data. No analytics.
+Record version, device/browser, language, task, expected vs actual, pass/fail, severity and reproduction steps. Do not include actual financial, disability, medical or immigration data in feedback. Fix critical issues before public release.

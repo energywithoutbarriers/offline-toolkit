@@ -1,3 +1,15 @@
+# v0.98.2 Accessibility & Read-Aloud Beta — testing addendum
+
+Date: 2026-12-10. Base: v0.98.1. Regression result: 627 static and injected Chromium browser-interface assertions passed, plus 29 simulated service-worker assertions (656 total). Six JavaScript files pass Node syntax checks. ZIP integrity and root file list verified at packaging. Assertions are checks of specific behavior, not 656 distinct features or independent user tests.
+
+New checks include: 13 section readers and 92 phrase controls present in all 8 UI languages; 17 visible plain-language summaries in each language and none when disabled; ordinary theme shortcut exits high contrast, device appearance follows simulated dark/light preference changes; section scope, summary and selected text-block playback; speed synchronization and storage; highlighting; pause/resume/stop; Korean phrase selects a Korean local voice; remote-only voices rejected; no saved-plan text sent to the speech mock. Existing checks include 72 calculator cases, 96 emergency cards, 56 script-filtering cases, 32 screen-light cases, 16 non-dialing practice checks, checklist, saved plan, download, simulated printing, keyboard focus, 200% text scaling and mobile reflow in eight languages, selected contrast measurements, and no uncaught interface exceptions. Service-worker mock covers precache, activation, update messages, offline asset lookup, old-cache cleanup and failed install behavior.
+
+Limitations: browser tests inject the HTML and scripts instead of navigating a live HTTPS deployment; previous attempts at local-server navigation were blocked. Storage, voices, speech, clipboard, printing and service-worker lifecycle were simulated. Actual audio output, iOS/Android voice availability, on-device storage persistence, installed app offline behavior, full WCAG conformance, screen-reader operation and translation quality are not established. No new safety/legal source audit was performed. No real calls or SMS were made.
+
+Real-device acceptance: verify all appearance options and toolbar synchronization; turn summaries on/off; read an entire section, summary and paragraph; try a bilingual phrase, speed, pause/resume/stop; confirm no speech on opening the page and no personal-plan audio; test a missing local voice; repeat in airplane mode after app readiness; test VoiceOver/TalkBack and keyboard navigation; verify old emergency plan survives an update and check export, print and delete with fictional details only. Verify the latest version in the installed app after GitHub Pages deploys. Never call/text 911 to test. Obtain independent translation, accessibility and safety/legal reviews before a general release.
+
+---
+
 # v0.98.1 Accessibility rendering hotfix — testing addendum
 
 Root cause: v0.98 declared `style-src 'unsafe-inline'` in its meta CSP, which blocks the linked same-origin accessibility.css. The patched document embeds that stylesheet directly under the allowed inline policy. The standalone CSS is retained as a source copy, not separately loaded.

@@ -1,6 +1,6 @@
 # Energy Without Barriers — NYC Offline Toolkit
 
-**v0.98.1 Accessibility & Inclusion Beta · December 10, 2026**
+**v0.98.2 Accessibility & Read-Aloud Beta · December 10, 2026**
 
 Every language. Every generation. Every home.
 
@@ -8,10 +8,10 @@ An independent public health initiative. This is a controlled community beta, no
 
 ## Deploy to the existing GitHub Pages repository
 
-1. Extract the ZIP. Upload all 14 individual files at the repository root of `energywithoutbarriers/offline-toolkit` (not the ZIP or a nested folder).
-2. Commit to `main` with `Release v0.98.1 Accessibility & Inclusion Beta`.
+1. Extract the ZIP. Upload all 15 individual files at the repository root of `energywithoutbarriers/offline-toolkit` (not the ZIP or a nested folder).
+2. Commit to `main` with `Release v0.98.2 Accessibility & Read-Aloud Beta`.
 3. Check GitHub Actions for a successful Pages deployment. Keep the existing Pages source (`main`, `/ (root)`) and HTTPS.
-4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98.1 and offline readiness.
+4. Open https://energywithoutbarriers.github.io/offline-toolkit/ online. Confirm version 0.98.2 and offline readiness.
 5. For existing v0.97 and earlier installations, save important work and close **all** tabs and home-screen instances of the toolkit, then reopen online. The new service worker may wait until old clients close. On v0.97 and later, use **Check for updates**, then **Apply downloaded update** if shown. An explicit apply can reload other open clients; save work in all tabs first. Do not clear browser storage just to force an update: it may erase a saved emergency plan.
 6. On iPhone use Safari's Share → Add to Home Screen; enable Open as Web App when offered. Android Chrome: menu → Install app / Add to Home screen. On desktop use the browser's install option if available. The in-app installation guide has instructions in all eight languages.
 7. Launch the installed app online; wait for the readiness status. Disconnect for a non-emergency test, close and reopen the app, then restore connectivity. A cache can be evicted or cleared; readiness is not a promise of indefinite availability.
@@ -20,14 +20,23 @@ An independent public health initiative. This is a controlled community beta, no
 
 - `index.html`: main semantic HTML, styles, original resource content and 48 telephone script panels.
 - `app.js`: calculator, navigator, translation selection, checklists, scripts, preferences and update controls.
-- `translations.js`: 290 keys in each of eight languages (English, Spanish, Korean, Simplified Chinese/Mandarin, Traditional Chinese/Cantonese, Bengali, Russian, Arabic).
+- `translations.js`: 319 keys in each of eight languages (English, Spanish, Korean, Simplified Chinese/Mandarin, Traditional Chinese/Cantonese, Bengali, Russian, Arabic).
 - `emergency.js`: emergency cards, copy-only SMS templates, steady white screen, non-dialing practice, and saved-plan controls.
-- `accessibility.js`, `accessibility.css`: accessibility preferences, local speech, disability checklist, navigation focus and responsive display.
-- `sw.js`: ten runtime assets precached before installation completes; staged activation and offline cache-first serving.
+- `accessibility.js`, `accessibility.css`: accessibility preferences, disability checklist, navigation focus and responsive display.
+- `readaloud.js`: section and phrase playback, local-only voice selection, speed and speech controls.
+- `sw.js`: eleven runtime assets precached before installation completes; staged activation and offline cache-first serving.
 - `manifest.webmanifest`, three PNG icons: installation metadata and original icons.
 - `README.md`, `VERIFICATION.md`, `TESTING.md`: deployment, source checks, tests and outstanding review.
 
-## New in v0.98 (retained in v0.98.1)
+## New in v0.98.2
+
+- A single Appearance selector includes device setting, ordinary light and dark, and high-contrast light and dark. The toolbar theme shortcut now exits high contrast and updates the selector rather than silently changing a hidden preference. Device setting follows changes in system appearance. Existing stored high-contrast preferences are retained. Reset returns to the device setting. Other accessibility controls have explanatory hints.
+- Optional plain-language summaries now cover all 13 main sections plus four assistance programs (HEAP, One Shot Deal, Con Edison discounts and NYSERDA EmPower+). Full detailed guidance remains available. Localized guides remain condensed draft adaptations, not full certified translations.
+- Every main section has Read aloud controls: entire section, summary, or a selected text block; four reading speeds, pause/resume, stop and text-block highlighting. Individual phone-script phrases and emergency SMS templates also have playback controls. The existing central reader remains available. Selecting a different reading stops the previous one. Speech does not start automatically; no personal saved-plan fields or saved plan text are read. Speed is saved locally. Only browser-reported local voices matching each text block's language are accepted; Cantonese is matched separately from Mandarin. Whole bilingual readings require compatible local voices for both languages. If a voice is missing, written information and native screen readers remain available. Actual voice availability, playback and offline speech depend on the device; no guarantee of offline audio.
+- All 15 files must be uploaded together to the existing root. The service worker cache is versioned and includes the new readaloud.js. Storage keys for prior emergency plans and display preferences remain unchanged. The existing inline accessibility stylesheet remains embedded under the CSP; maintainers must keep the standalone CSS synchronized.
+- This is a usability update, not a new review of legal, emergency, translation, or accessibility conformance. See TESTING.md for new test results and VERIFICATION.md for previous source review.
+
+## Historical v0.98 features (appearance and speech behavior superseded by v0.98.2)
 
 - Global Accessibility Center: four sizes (100%, 122%, 150%, 200% of base), high contrast light/dark, increased text spacing, enlarged controls, reduced motion and optional plain-language summaries for seven core sections. Full guidance is never hidden. The existing larger-text and dark-mode buttons remain; the high-contrast choice overrides the visual theme while active. Settings are local, optional, and resettable; no diagnosis is requested.
 - Optional read-aloud for eight selected public information topics. The app accepts only browser-reported local voices matching the selected language, with no remote voice fallback. Voices may be unavailable or fail even when labeled local; no guarantee of offline audio. No microphone permissions, personal plan text or automated reading. Stop cancels reading; changing language or leaving the app stops active reading. Screen readers and written text remain available.

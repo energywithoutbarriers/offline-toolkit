@@ -22,3 +22,6 @@ body,main,section,header,fieldset,div,label,li,h1,h2,h3,h4,a,button,legend{overf
 input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 html[data-contrast=light] header a,html[data-contrast=dark] header a{color:var(--link)}
 html[data-contrast=light] header a.access-top,html[data-contrast=dark] header a.access-top{color:var(--ink)}
+
+/* v0.98.2 section audio and settings */
+.setting-hint{display:block;font-size:.85em;font-weight:normal;color:var(--muted);margin-block-start:.35em;line-height:1.5}.section-audio{border:1px solid var(--line);border-radius:8px;padding:10px;margin-block:12px;min-inline-size:0}.section-audio legend{font-weight:bold;max-inline-size:100%}.section-audio .field{margin:4px 0}.section-audio .toolbar{margin-block:8px}.section-audio button:disabled,#a-pause:disabled{opacity:.65;cursor:default}.section-audio [role=status]:empty{display:none}.section-audio select{max-inline-size:100%}.program-summary{border-inline-start:4px solid var(--green);padding-inline-start:.75em;font-weight:normal}.reading-now{outline:3px solid var(--focus);outline-offset:3px;background:var(--notice,#e7f0eb);color:var(--ink)}.phrase-audio{margin-block:4px 10px}.section-audio .field select{font-weight:normal}@media print{.section-audio,.phrase-audio{display:none!important}}

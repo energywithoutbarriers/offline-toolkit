@@ -2,8 +2,8 @@
 const $=id=>document.getElementById(id), all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const names={en:'English',es:'Español',ko:'한국어','zh-Hans':'简体中文（普通话）','yue-Hant':'繁體中文（廣東話）',bn:'বাংলা',ru:'Русский',ar:'العربية'};
 const englishNames={English:'English',Spanish:'Español',Korean:'한국어',Mandarin:'普通话',Cantonese:'廣東話',Bengali:'বাংলা',Russian:'Русский',Arabic:'العربية'};
-const locales=Object.keys(names), cacheName='ewb-toolkit-v0981-20261210-1';
-const assets=['index.html','app.js','translations.js','emergency.js','accessibility.js','accessibility.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const locales=Object.keys(names), cacheName='ewb-toolkit-v0982-20261210-1';
+const assets=['index.html','app.js','translations.js','emergency.js','accessibility.js','readaloud.js','accessibility.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 function readPref(k){try{return localStorage.getItem('ewb-'+k)}catch{return null}}
 function savePref(k,v){try{localStorage.setItem('ewb-'+k,v)}catch{}}
 function detect(){for(const raw of navigator.languages||[navigator.language]){const l=(raw||'').toLowerCase();if(l.startsWith('yue')||/^zh-(hant|tw|hk|mo)/.test(l))return 'yue-Hant';if(l.startsWith('zh'))return 'zh-Hans';if(locales.includes(l.split('-')[0]))return l.split('-')[0]}return 'en'}
@@ -42,7 +42,7 @@ function guides(){for(const [id,blocks] of Object.entries(resourceBlocks)){const
 for(const p of all('.original-guide p,.language details p,#application p.bullet,#safety p.bullet')){if(!p.querySelector('a'))linkify(p,p.textContent)}
 let theme=readPref('theme')==='dark'?'dark':'light',large=readPref('large')==='true';
 function appearance(){document.documentElement.dataset.theme=theme;document.body.classList.toggle('large',large);$('theme').textContent=t(theme==='dark'?'light':'dark');$('theme').setAttribute('aria-pressed',String(theme==='dark'));$('text-size').textContent=t(large?'standard':'large');$('text-size').setAttribute('aria-pressed',String(large))}
-$('theme').addEventListener('click',()=>{theme=theme==='dark'?'light':'dark';savePref('theme',theme);appearance()});$('text-size').addEventListener('click',()=>{large=!large;savePref('large',String(large));appearance()});$('print-all').addEventListener('click',()=>window.print());
+$('text-size').addEventListener('click',()=>{large=!large;savePref('large',String(large));appearance()});$('print-all').addEventListener('click',()=>window.print());
 function localize(syncScripts){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title='Energy Without Barriers — '+t('title');$('ui-language').value=lang;for(const el of all('[data-i18n]'))write(el,el.dataset.i18n);for(const el of all('[data-i18n-aria]'))el.setAttribute('aria-label',t(el.dataset.i18nAria));for(const o of all('#interpreter-language option'))if(o.value!=='other')o.textContent=englishNames[o.value]||o.value;appearance();calc();showPlan();for(const id of ['application','safety'])progress(id);guides();if(syncScripts){$('lang').value=lang;updateScripts()}$('offline-status').textContent=t(offlineState);$('copy-status').textContent=copyState?t(copyState):'';$('update-status').textContent=updateState?t(updateState):''}
 $('ui-language').addEventListener('change',()=>{lang=$('ui-language').value;savePref('language',lang);localize(true)});
 localize(true);interpreterScript();

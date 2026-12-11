@@ -1,0 +1,31 @@
+# Selected source verification record — v0.97
+
+Review date: **2026-12-10**. Scope: selected English emergency, utility rights, contact and assistance claims in the original v0.96 source and preserved in this release. Official sources consulted below. This is an editorial cross-check, not a comprehensive legal, clinical, safety or linguistic audit. No agencies were contacted. All eight language versions require independent review; non-English guides remain condensed adaptations. Links, eligibility and procedures can change. The date does not imply every sentence or outbound link was verified.
+
+| Topic / app section | Finding and scope | Official source |
+|---|---|---|
+| 911 and Text-to-911 | NYC advises calling if possible; text only when unable to call. NYC SMS service supports English and Spanish and requires a text/data plan and usable communications. Templates request incident and location; do not send automatically. | https://www.nyc.gov/site/text911/index.page |
+| Gas leak | Leave promptly; avoid using electrical switches or phones inside; contact 911 from a safe distance. | https://www.nyc.gov/site/hpd/services-and-information/gas.page and https://portal.311.nyc.gov/article/?kanumber=KA-02048 |
+| Carbon monoxide, generators | Fresh air and emergency help for alarm/exposure; generators must be outdoors, away from openings. NYC Health specifies 20 feet from open windows/enclosed areas. App summary is not a generator manual. | https://www.nyc.gov/site/em/ready/carbon-monoxide.page and https://www.nyc.gov/site/doh/health/health-topics/carbon-monoxide.page |
+| Outages, power-dependent equipment | Battery lights rather than candles, keep cold storage closed, avoid downed lines, plan backup power; call 911 for immediate danger. | https://www.nyc.gov/site/em/ready/be-ready-new-york.page and https://www.nyc.gov/site/em/ready/utility-disruptions.page and https://www.nyc.gov/site/doh/health/emergency-preparedness/emergencies-cyber-power-outage.page |
+| Heat / hot water | Contact landlord or building manager, then NYC311 for unresolved nonemergency complaints. | https://portal.311.nyc.gov/article/?kanumber=KA-01036 |
+| Utility contact numbers | Con Edison 1-800-752-6633; National Grid NYC gas emergency 718-643-4050 (Brooklyn, Queens and Staten Island service areas). Contact the correct provider for the address. | https://www.coned.com/en/contact-us and https://www.nyc.gov/site/em/ready/gas-disruptions.page |
+| No signal / satellite | Supported iPhones and compatible Pixels offer emergency satellite options when ordinary service is unavailable. Try emergency calling first and follow device prompts. Availability varies; PWA cannot launch or guarantee satellite rescue. | https://support.apple.com/en-us/101573 and https://support.google.com/pixelphone/answer/15254448 |
+| HEFPA notice | DPS describes written final termination notice and normally 15 days to resolve nonpayment; exceptions and procedures exist. App uses general, non-guaranteed wording. | https://dps.ny.gov/your-rights-residential-gas-electric-or-steam-customer-under-hefpa |
+| Deferred payments, billing disputes | DPS describes financial-hardship arrangements and dispute protections when undisputed charges are paid. Conditions apply; seek individualized help. | Same DPS HEFPA page |
+| Medical / cold-weather / older adult protections | Medical certification normally maintains service initially for 30 days; further conditions/renewals apply. November 1–April 15 is a special-procedure period, not a universal ban. Special safeguards apply for eligible households; notify utility. | Same DPS HEFPA page and https://dps.ny.gov/node/7456 |
+| Third-party notice and language | Third party must consent, ordinarily in writing, and is not liable for bills. DPS offers language assistance. | Same DPS HEFPA page and https://dps.ny.gov/language-access |
+| DPS complaint and shutoff hotlines | 1-800-342-3377 (business days 8:30am–4pm); 1-800-342-3355 (business days 7:30am–7:30pm). These are not 24-hour emergency dispatch lines. | Same DPS HEFPA page |
+| HEAP and One Shot Deal | NYC HRA contact 718-557-1399; eligibility and application availability vary. No promise of aid or current benefit amounts. | https://access.nyc.gov/programs/home-energy-assistance-program-heap/ and https://access.nyc.gov/programs/one-shot-deal/ |
+| Con Edison affordability | Eligible residential customers can receive monthly discounts. | https://www.coned.com/en/accounts-billing/payment-plans-assistance/energy-affordability-program |
+| NYSERDA EmPower+ | Income-linked energy improvements; general NYSERDA phone 1-866-NYSERDA / 1-866-697-3732. | https://www.nyserda.ny.gov/EmPower and https://www.nyserda.ny.gov/Contacts |
+| Energy burden | US DOE LEAD uses 6% or higher as a high-burden benchmark. App uses monthly gross income and home energy costs as an educational estimate, not program eligibility. | https://www.energy.gov/cmei/scep/low-income-energy-affordability-data-lead-tool |
+| Installation instructions | Apple and Chrome document adding/installing web apps. Menus vary; readiness and retention require real-device tests. | https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios and https://support.google.com/chrome/answer/9658361 |
+| Accessibility target | WCAG 2.2 AA is a target, not certified compliance. | https://www.w3.org/TR/WCAG22/ |
+
+## Outstanding checks
+
+- Independent qualified translator review of all emergency cards, SMS wording, instructions, UI messages and condensed guides; review Korean with family for usability and an independent qualified reviewer for meaning.
+- Full sentence-level legal review including current regulations, exceptions, tenant-specific applicability, eligibility rules, official URLs and seasonal programs; obtain safety specialist review of the full emergency and safety content. No certification or agency endorsement implied.
+- Native flashlight/device instructions and satellite availability are device-dependent. Verify actual devices; no real emergency calls/texts for testing.
+- Confirm current contact details and program dates at publication and periodically afterward; record changes here. Preserve paper resources and advise users to verify current official guidance online when possible.

@@ -20,13 +20,13 @@ const EWB_AUDIO=(()=>{
  function setRate(v){if(!allowedRates.includes(v))return;if(active)stop();rate=v;savePref('read-rate',v);sync()}
  function getLang(el){const l=el.closest('[lang]')?.lang;return locales.includes(l)?l:lang}
  function visible(el){return !!el.getClientRects().length&&!el.closest('[hidden]')}
- function safe(el){return !el.closest('#ewb-plan,#ewb-plan-dialog,#ewb-print-sheet,.section-audio,.phrase-audio,.access-options,.interactive-only:not(#accessibility),.back,[aria-hidden="true"],script,style,button,select,textarea,input,nav')}
+ function safe(el){return !el.closest('#ewb-plan,#ewb-plan-dialog,#ewb-print-sheet,.section-audio,.phrase-audio,.recorded-audio,.access-options,.interactive-only:not(#accessibility),.back,[aria-hidden="true"],script,style,button,select,textarea,input,nav')}
  function readable(root){return [...root.querySelectorAll('h2,h3,h4,p,li,label.check span,#calc-result,#plan')].filter(el=>safe(el)&&visible(el)&&!el.matches('#copy-status,#update-status,#a-status,#a-read-status,#a-voice-status,[role=status]:not(#calc-result):not(.progress):not(#d-progress)')&&!(el.id==='plan'&&el.querySelector('li'))&&!(el.matches('li')&&el.querySelector('p'))&&el.textContent.trim())}
  function summaries(root){return [...root.querySelectorAll('.plain-summary p,.program-summary')].filter(el=>safe(el)&&!el.closest('.original-guide[hidden],.localized-guide[hidden]'))}
  function blocks(el){const str=el.textContent.replace(/\s+/g,' ').trim();if(!str)return []; // bounded utterances help mobile speech engines; preserve characters
  const parts=[];let rem=str;while(rem.length>220){let cut=rem.lastIndexOf(' ',220);if(cut<60)cut=220;if(/[\uD800-\uDBFF]/.test(rem[cut-1]))cut--;parts.push(rem.slice(0,cut));rem=rem.slice(cut).trimStart()}if(rem)parts.push(rem);return parts.map(text=>({text,el,l:getLang(el)}))}
  function play(panel,els,phrase=null,phone=false){
-  stop();const queue=els.flatMap(blocks);if(!queue.length){announce(panel,'readEmpty');return}
+  stop();for(const a of document.querySelectorAll(".recorded-audio audio"))a.pause();const queue=els.flatMap(blocks);if(!queue.length){announce(panel,'readEmpty');return}
   if(!synth()||typeof SpeechSynthesisUtterance!=='function'){announce(panel,'aFail');return}
   // Refresh the voice list inside the user's tap, never defer first speak to a timer.
   for(const q of queue)q.voice=voice(q.l);

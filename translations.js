@@ -88,7 +88,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Every language. Every generation. Every home.",
   "title": "NYC Offline Toolkit",
   "subtitle": "Essential tools and resources for energy assistance, utility rights, language access and home safety.",
-  "version": "Version 0.98.4 beta · December 2026 · Draft translations and resource information; verify with official providers.",
+  "version": "Version 0.98.5 beta · December 2026 · Draft translations and resource information; verify with official providers.",
   "urgent": "For fire, suspected gas leaks, carbon monoxide or immediate danger, call 911 from a safe location.",
   "intro": "After initial online setup and successful caching, this toolkit works offline. No sign-in is required. Calls need telephone service; official websites and applications need internet. Verify information with providers.",
   "large": "Larger text",
@@ -409,7 +409,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Cada idioma. Cada generación. Cada hogar.",
   "title": "Herramientas sin conexión de NYC",
   "subtitle": "Recursos esenciales para asistencia energética, derechos, acceso lingüístico y seguridad en el hogar.",
-  "version": "Versión beta 0.98.4 · diciembre de 2026 · Traducciones e información preliminares; verifique con los organismos oficiales.",
+  "version": "Versión beta 0.98.5 · diciembre de 2026 · Traducciones e información preliminares; verifique con los organismos oficiales.",
   "urgent": "Ante incendio, posible fuga de gas, monóxido de carbono o peligro inmediato, llame al 911 desde un lugar seguro.",
   "intro": "Tras la configuración y descarga inicial, funciona sin internet. No requiere cuenta. Las llamadas necesitan servicio telefónico y los sitios y solicitudes oficiales, internet. Verifique la información.",
   "large": "Texto más grande",
@@ -730,7 +730,7 @@ const EWB_TRANSLATIONS = {
   "tag": "모든 언어. 모든 세대. 모든 가정.",
   "title": "뉴욕시 오프라인 지원 도구",
   "subtitle": "에너지 지원, 공공요금 권리, 언어 접근 및 가정 안전을 위한 필수 자료입니다.",
-  "version": "0.98.4 베타 · 2026년 12월 · 번역 및 자료는 검토 전 초안입니다. 공식 기관에 확인하세요.",
+  "version": "0.98.5 베타 · 2026년 12월 · 번역 및 자료는 검토 전 초안입니다. 공식 기관에 확인하세요.",
   "urgent": "화재, 가스 누출 의심, 일산화탄소 또는 즉각적 위험 시 안전한 곳에서 911에 전화하세요.",
   "intro": "온라인 초기 설정 및 저장이 완료되면 오프라인에서 작동합니다. 로그인은 필요 없습니다. 전화는 통신 서비스, 공식 사이트와 신청은 인터넷이 필요합니다. 기관에 정보를 확인하세요.",
   "large": "큰 글자",
@@ -1051,7 +1051,7 @@ const EWB_TRANSLATIONS = {
   "tag": "每种语言。每一代人。每个家庭。",
   "title": "纽约市离线工具包",
   "subtitle": "能源援助、公用事业权益、语言服务及居家安全的实用资源。",
-  "version": "0.98.4 测试版 · 2026年12月 · 翻译及资料为待核实草稿，请向官方机构确认。",
+  "version": "0.98.5 测试版 · 2026年12月 · 翻译及资料为待核实草稿，请向官方机构确认。",
   "urgent": "发生火灾、疑似燃气泄漏、一氧化碳或紧急危险时，请在安全地点拨打911。",
   "intro": "首次联网设置并成功缓存后即可离线使用。无需登录。打电话需要电话服务，官方网页和申请需要网络。请向机构核实信息。",
   "large": "放大文字",
@@ -1372,7 +1372,7 @@ const EWB_TRANSLATIONS = {
   "tag": "每種語言。每一代人。每個家庭。",
   "title": "紐約市離線工具包",
   "subtitle": "能源援助、公用事業權益、語言服務及家居安全的實用資源。",
-  "version": "0.98.4 測試版 · 2026年12月 · 翻譯及資料為待核實草稿，請向官方機構確認。",
+  "version": "0.98.5 測試版 · 2026年12月 · 翻譯及資料為待核實草稿，請向官方機構確認。",
   "urgent": "遇到火警、懷疑煤氣洩漏、一氧化碳或即時危險，請在安全地方致電911。",
   "intro": "首次上網設定並成功快取後即可離線使用。無需登入。打電話需要電話服務，官方網頁及申請需要網絡。請向機構核實資料。",
   "large": "放大文字",
@@ -1693,7 +1693,7 @@ const EWB_TRANSLATIONS = {
   "tag": "প্রতিটি ভাষা। প্রতিটি প্রজন্ম। প্রতিটি পরিবার।",
   "title": "নিউ ইয়র্ক সিটির অফলাইন টুলকিট",
   "subtitle": "জ্বালানি সহায়তা, ইউটিলিটি অধিকার, ভাষা সেবা ও বাড়ির নিরাপত্তার প্রয়োজনীয় উপকরণ।",
-  "version": "0.98.4 বেটা · ডিসেম্বর ২০২৬ · অনুবাদ ও তথ্য খসড়া; সরকারি সংস্থার কাছে যাচাই করুন।",
+  "version": "0.98.5 বেটা · ডিসেম্বর ২০২৬ · অনুবাদ ও তথ্য খসড়া; সরকারি সংস্থার কাছে যাচাই করুন।",
   "urgent": "আগুন, সন্দেহজনক গ্যাস লিক, কার্বন মনোক্সাইড বা তাৎক্ষণিক বিপদে নিরাপদ স্থান থেকে 911 নম্বরে ফোন করুন।",
   "intro": "প্রথমবার অনলাইনে সেটআপ ও সংরক্ষণ হলে অফলাইনে চলে। লগইন লাগে না। ফোনের জন্য ফোন সেবা, সরকারি সাইট ও আবেদনের জন্য ইন্টারনেট লাগে। তথ্য যাচাই করুন।",
   "large": "বড় লেখা",
@@ -2014,7 +2014,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Каждый язык. Каждое поколение. Каждый дом.",
   "title": "Офлайн-справочник Нью-Йорка",
   "subtitle": "Основные ресурсы по энергопомощи, правам потребителей, языковой поддержке и безопасности дома.",
-  "version": "Версия 0.98.4 бета · декабрь 2026 · Черновые переводы и сведения; уточняйте у официальных организаций.",
+  "version": "Версия 0.98.5 бета · декабрь 2026 · Черновые переводы и сведения; уточняйте у официальных организаций.",
   "urgent": "При пожаре, подозрении на утечку газа, угарном газе или непосредственной опасности звоните 911 из безопасного места.",
   "intro": "После первой онлайн-настройки и сохранения работает без интернета. Вход не нужен. Для звонков нужна связь, для сайтов и заявлений — интернет. Уточняйте сведения.",
   "large": "Увеличить текст",
@@ -2335,7 +2335,7 @@ const EWB_TRANSLATIONS = {
   "tag": "كل لغة. كل جيل. كل منزل.",
   "title": "مجموعة أدوات نيويورك دون إنترنت",
   "subtitle": "موارد أساسية لمساعدات الطاقة وحقوق المرافق والخدمات اللغوية وسلامة المنزل.",
-  "version": "الإصدار التجريبي 0.98.4 · ديسمبر 2026 · ترجمات ومعلومات أولية؛ تحقق لدى الجهات الرسمية.",
+  "version": "الإصدار التجريبي 0.98.5 · ديسمبر 2026 · ترجمات ومعلومات أولية؛ تحقق لدى الجهات الرسمية.",
   "urgent": "عند الحريق أو الاشتباه بتسرب الغاز أو أول أكسيد الكربون أو خطر فوري، اتصل بـ 911 من مكان آمن.",
   "intro": "بعد الإعداد الأولي عبر الإنترنت والتخزين الناجح تعمل الأدوات دون اتصال. لا يلزم تسجيل الدخول. المكالمات تحتاج خدمة هاتفية والمواقع والطلبات الرسمية تحتاج الإنترنت. تحقق من المعلومات.",
   "large": "تكبير النص",
@@ -2579,3 +2579,13 @@ Object.assign(EWB_TRANSLATIONS["yue-Hant"], {"phoneVoice": "試用手機或瀏�
 Object.assign(EWB_TRANSLATIONS["bn"], {"phoneVoice": "ফোন বা ব্রাউজারের কণ্ঠ চেষ্টা করুন", "voiceTest": "স্থানীয় কণ্ঠ পরীক্ষা করুন", "voiceConsent": "এই বিকল্প অনলাইন কণ্ঠসেবা ব্যবহার করতে পারে। শুধু প্রকাশ্য নির্দেশিকা পড়বে। চালিয়ে যাবেন?", "voicePrivate": "নির্বাচিত লেখায় ব্যক্তিগত বা ইন্টারঅ্যাকটিভ তথ্য আছে। স্থানীয় কণ্ঠ বা প্রকাশ্য অনুচ্ছেদ বেছে নিন।", "voiceWait": "অডিও শুরু হওয়ার অপেক্ষায়…", "voicePlaying": "অডিও শুরু হয়েছে। বন্ধ করতে থামান চাপুন।", "voiceNoStart": "অডিও শুরু হওয়া শনাক্ত হয়নি। ফোনের কণ্ঠ বা স্ক্রিন রিডার চেষ্টা করুন।", "voiceTestText": "এটি Energy Without Barriers-এর কণ্ঠ পরীক্ষা।", "aReadHint": "প্রথমে মিল থাকা স্থানীয় কণ্ঠ ব্যবহার করা হয়। অনুমতি দিলে ফোন বা ব্রাউজারের কণ্ঠ শুধু প্রকাশ্য লেখার জন্য অনলাইন সেবা ব্যবহার করতে পারে। অফলাইন অডিও নিশ্চিত নয়। ব্যক্তিগত পরিকল্পনা পড়া হয় না।", "aNoVoice": "মিল থাকা স্থানীয় কণ্ঠ নেই। প্রকাশ্য লেখার জন্য ফোনের কণ্ঠ বা স্ক্রিন রিডার ব্যবহার করুন।", "aFail": "পড়া ব্যর্থ হয়েছে। ফোনের কণ্ঠ বা স্ক্রিন রিডার চেষ্টা করুন।"});
 Object.assign(EWB_TRANSLATIONS["ru"], {"phoneVoice": "Попробовать голос телефона или браузера", "voiceTest": "Проверить локальный голос", "voiceConsent": "Эта функция может использовать онлайн-сервис речи. Будет прочитан только публичный текст справки. Продолжить?", "voicePrivate": "Выбран личный или интерактивный текст. Используйте локальный голос или выберите публичный абзац.", "voiceWait": "Ожидание начала аудио…", "voicePlaying": "Аудио началось. Нажмите «Стоп» для завершения.", "voiceNoStart": "Начало аудио не обнаружено. Попробуйте голос телефона или экранный диктор.", "voiceTestText": "Это проверка голоса Energy Without Barriers.", "aReadHint": "Предпочтительны подходящие локальные голоса. С разрешения голос телефона или браузера может использовать онлайн-сервис только для публичного текста. Офлайн-аудио не гарантируется. Личные планы не читаются.", "aNoVoice": "Нет подходящего локального голоса. Для публичного текста попробуйте голос телефона или экранный диктор.", "aFail": "Не удалось прочитать. Попробуйте голос телефона или экранный диктор."});
 Object.assign(EWB_TRANSLATIONS["ar"], {"phoneVoice": "جرّب صوت الهاتف أو المتصفح", "voiceTest": "اختبر الصوت المحلي", "voiceConsent": "قد يستخدم هذا الخيار خدمة صوتية عبر الإنترنت. سيقرأ النص العام للدليل فقط. هل تريد المتابعة؟", "voicePrivate": "يتضمن الاختيار نصًا شخصيًا أو تفاعليًا. استخدم صوتًا محليًا أو اختر فقرة عامة.", "voiceWait": "في انتظار بدء الصوت…", "voicePlaying": "بدأ الصوت. اضغط إيقاف لإنهاء القراءة.", "voiceNoStart": "لم يُرصد بدء الصوت. جرّب صوت الهاتف أو قارئ الشاشة.", "voiceTestText": "هذا اختبار صوتي لمبادرة Energy Without Barriers.", "aReadHint": "تُفضّل الأصوات المحلية المطابقة. قد يستخدم صوت الهاتف أو المتصفح خدمة عبر الإنترنت للنص العام فقط وبعد الموافقة. الصوت دون اتصال غير مضمون. لا تُقرأ الخطط الشخصية.", "aNoVoice": "لا يتوفر صوت محلي مطابق. جرّب صوت الهاتف للنص العام أو قارئ الشاشة.", "aFail": "تعذرت القراءة. جرّب صوت الهاتف أو قارئ الشاشة."});
+
+// Recorded audio UI strings: draft translations.
+Object.assign(EWB_TRANSLATIONS["en"], {"recordedTitle": "Recorded audio summary (draft)", "recordedHint": "Play a short recording using normal audio playback, not speech synthesis. The full text remains available. Synthetic voice; pronunciation not independently reviewed.", "recordedTest": "Recorded audio test", "recordedEnglish": "Recorded test is in English.", "recordedError": "Audio could not load or play. Check media volume and output; reconnect and verify offline readiness.", "recordedLimited": "Recorded summaries currently available in English and Spanish only. Use device speech or a screen reader for other languages."});
+Object.assign(EWB_TRANSLATIONS["es"], {"recordedTitle": "Resumen de audio grabado (borrador)", "recordedHint": "Escuche una grabación breve con el reproductor de audio, sin síntesis de voz del navegador. El texto completo sigue disponible. Voz sintética; pronunciación sin revisión independiente.", "recordedTest": "Prueba de audio grabado", "recordedEnglish": "La prueba grabada está en inglés.", "recordedError": "No se pudo cargar o reproducir el audio. Revise el volumen y la salida de audio; vuelva a conectarse y compruebe el acceso sin conexión.", "recordedLimited": "Los resúmenes grabados solo están disponibles en inglés y español. Para otros idiomas, use la voz del dispositivo o un lector de pantalla."});
+Object.assign(EWB_TRANSLATIONS["ko"], {"recordedTitle": "녹음된 음성 요약(초안)", "recordedHint": "브라우저 음성 합성 대신 일반 오디오로 짧은 녹음을 재생합니다. 전체 글도 볼 수 있습니다. 합성 음성의 발음은 독립 검토 전입니다.", "recordedTest": "녹음 음성 테스트", "recordedEnglish": "녹음 테스트는 영어입니다.", "recordedError": "오디오를 불러오거나 재생하지 못했습니다. 음량과 출력 장치를 확인하고 인터넷 연결 후 오프라인 준비 상태를 확인하세요.", "recordedLimited": "녹음된 요약은 현재 영어와 스페인어만 지원합니다. 다른 언어는 기기 음성 또는 화면 읽기 기능을 이용하세요."});
+Object.assign(EWB_TRANSLATIONS["zh-Hans"], {"recordedTitle": "录制音频摘要（草稿）", "recordedHint": "使用普通音频播放器播放短录音，不依赖浏览器语音合成。完整文字仍可阅读。合成语音发音未经独立审核。", "recordedTest": "录制音频测试", "recordedEnglish": "录制测试使用英语。", "recordedError": "无法加载或播放音频。请检查媒体音量和输出设备，重新联网并检查离线状态。", "recordedLimited": "录制摘要目前仅支持英语和西班牙语。其他语言请使用设备语音或屏幕阅读器。"});
+Object.assign(EWB_TRANSLATIONS["yue-Hant"], {"recordedTitle": "錄製音訊摘要（草稿）", "recordedHint": "用一般音訊播放器播放短錄音，不依賴瀏覽器語音合成。完整文字仍可閱讀。合成語音發音未經獨立審核。", "recordedTest": "錄製音訊測試", "recordedEnglish": "錄音測試使用英語。", "recordedError": "未能載入或播放音訊。請檢查媒體音量及輸出裝置，重新連線並檢查離線狀態。", "recordedLimited": "錄製摘要目前只支援英語及西班牙語。其他語言請用裝置語音或屏幕閱讀器。"});
+Object.assign(EWB_TRANSLATIONS["bn"], {"recordedTitle": "রেকর্ড করা অডিও সারাংশ (খসড়া)", "recordedHint": "ব্রাউজারের কণ্ঠস্বরের বদলে সাধারণ অডিও প্লেয়ারে ছোট রেকর্ডিং শুনুন। সম্পূর্ণ লেখা পড়া যাবে। কৃত্রিম কণ্ঠের উচ্চারণ স্বাধীনভাবে যাচাই করা হয়নি।", "recordedTest": "রেকর্ড করা অডিও পরীক্ষা", "recordedEnglish": "পরীক্ষার রেকর্ডিং ইংরেজিতে।", "recordedError": "অডিও চালানো যায়নি। মিডিয়ার ভলিউম ও আউটপুট পরীক্ষা করুন; আবার সংযোগ করে অফলাইন প্রস্তুতি দেখুন।", "recordedLimited": "রেকর্ড করা সারাংশ এখন শুধু ইংরেজি ও স্প্যানিশে আছে। অন্য ভাষায় ডিভাইসের কণ্ঠ বা স্ক্রিন রিডার ব্যবহার করুন।"});
+Object.assign(EWB_TRANSLATIONS["ru"], {"recordedTitle": "Записанное аудиорезюме (черновик)", "recordedHint": "Прослушайте короткую запись обычным аудиоплеером без синтеза речи браузера. Полный текст остаётся доступным. Произношение синтетического голоса независимо не проверено.", "recordedTest": "Проверка записанного аудио", "recordedEnglish": "Проверочная запись на английском языке.", "recordedError": "Не удалось загрузить или воспроизвести аудио. Проверьте громкость и устройство вывода, подключитесь к интернету и проверьте готовность к работе офлайн.", "recordedLimited": "Записанные резюме пока доступны только на английском и испанском. Для других языков используйте голос устройства или экранный диктор."});
+Object.assign(EWB_TRANSLATIONS["ar"], {"recordedTitle": "ملخص صوتي مسجل (مسودة)", "recordedHint": "استمع إلى تسجيل قصير باستخدام مشغل الصوت العادي دون تحويل النص إلى كلام في المتصفح. النص الكامل متاح. لم يخضع نطق الصوت الاصطناعي لمراجعة مستقلة.", "recordedTest": "اختبار الصوت المسجل", "recordedEnglish": "التسجيل التجريبي باللغة الإنجليزية.", "recordedError": "تعذر تحميل الصوت أو تشغيله. تحقق من مستوى الصوت وجهاز الإخراج ثم أعد الاتصال وتحقق من جاهزية العمل دون إنترنت.", "recordedLimited": "الملخصات المسجلة متاحة حاليا بالإنجليزية والإسبانية فقط. للغات الأخرى استخدم صوت الجهاز أو قارئ الشاشة."});

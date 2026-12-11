@@ -1,3 +1,11 @@
+# v0.98.5 targeted checks
+
+Current release: all JavaScript syntax checked; 28 MP3 files inspected with ffprobe (valid MP3 streams with nonzero duration); 54 targeted assertions in injected Chromium document including native player visibility and correct file selection in all eight UI languages, absence of autoplay, calculator regression, and no recorded JavaScript exceptions. One MP3 was played from a Blob in Chromium, and its playback clock advanced; audible output not independently assessed. 20 simulated service worker assertions passed, including precache inventory and byte range responses (206/416). Real HTTP navigation was blocked by administrator policy; actual Safari, deployed caching, native audio controls, audio output and offline playback on physical devices remain untested. Older regression results below are historical only; full regression suite not rerun for this release.
+
+---
+
+## Previous release records (historical)
+
 # v0.98.4 targeted mobile speech checks — December 10, 2026
 
 - All JavaScript files passed Node syntax checks. ZIP integrity checked.

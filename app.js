@@ -2,8 +2,8 @@
 const $=id=>document.getElementById(id), all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const names={en:'English',es:'Español',ko:'한국어','zh-Hans':'简体中文（普通话）','yue-Hant':'繁體中文（廣東話）',bn:'বাংলা',ru:'Русский',ar:'العربية'};
 const englishNames={English:'English',Spanish:'Español',Korean:'한국어',Mandarin:'普通话',Cantonese:'廣東話',Bengali:'বাংলা',Russian:'Русский',Arabic:'العربية'};
-const locales=Object.keys(names), cacheName='ewb-toolkit-v0984-20261210-1';
-const assets=['index.html','app.js','translations.js','emergency.js','accessibility.js','readaloud.js','accessibility.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const locales=Object.keys(names), cacheName='ewb-toolkit-v0985-20261210-1';
+const assets=['index.html','app.js','translations.js','emergency.js','accessibility.js','readaloud.js','accessibility.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','recorded-audio.js','audio-en-accessibility.mp3','audio-en-emergency-mode.mp3','audio-en-disability.mp3','audio-en-calculator.mp3','audio-en-navigator.mp3','audio-en-scripts.mp3','audio-en-application.mp3','audio-en-safety.mp3','audio-en-emergency.mp3','audio-en-rights.mp3','audio-en-guide.mp3','audio-en-install.mp3','audio-en-about.mp3','audio-en-test.mp3','audio-es-accessibility.mp3','audio-es-emergency-mode.mp3','audio-es-disability.mp3','audio-es-calculator.mp3','audio-es-navigator.mp3','audio-es-scripts.mp3','audio-es-application.mp3','audio-es-safety.mp3','audio-es-emergency.mp3','audio-es-rights.mp3','audio-es-guide.mp3','audio-es-install.mp3','audio-es-about.mp3','audio-es-test.mp3'];
 function readPref(k){try{return localStorage.getItem('ewb-'+k)}catch{return null}}
 function savePref(k,v){try{localStorage.setItem('ewb-'+k,v)}catch{}}
 function detect(){for(const raw of navigator.languages||[navigator.language]){const l=(raw||'').toLowerCase();if(l.startsWith('yue')||/^zh-(hant|tw|hk|mo)/.test(l))return 'yue-Hant';if(l.startsWith('zh'))return 'zh-Hans';if(locales.includes(l.split('-')[0]))return l.split('-')[0]}return 'en'}

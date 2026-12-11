@@ -1,0 +1,206 @@
+{
+  "audio-en-accessibility.mp3": {
+    "language": "en",
+    "keys": [
+      "plainAccess"
+    ],
+    "transcript": "Change how the app looks or reads. Your choices stay on this device when storage works."
+  },
+  "audio-en-emergency-mode.mp3": {
+    "language": "en",
+    "keys": [
+      "plainEmergency"
+    ],
+    "transcript": "If your life is in danger, contact 911. These tools give information, not rescue."
+  },
+  "audio-en-disability.mp3": {
+    "language": "en",
+    "keys": [
+      "plainDisability"
+    ],
+    "transcript": "Plan for power, movement and communication before an emergency. Ask a trusted person or provider for help."
+  },
+  "audio-en-calculator.mp3": {
+    "language": "en",
+    "keys": [
+      "plainCalc"
+    ],
+    "transcript": "Enter monthly income and energy bills. The result shows how much of your income goes to energy."
+  },
+  "audio-en-navigator.mp3": {
+    "language": "en",
+    "keys": [
+      "plainNav"
+    ],
+    "transcript": "Choose your problem. See where to ask for help."
+  },
+  "audio-en-scripts.mp3": {
+    "language": "en",
+    "keys": [
+      "plainScripts"
+    ],
+    "transcript": "Choose a language and a situation. Read or copy the words to use."
+  },
+  "audio-en-application.mp3": {
+    "language": "en",
+    "keys": [
+      "plainApplication"
+    ],
+    "transcript": "Gather the documents on this list. Ask the program which ones you need before applying."
+  },
+  "audio-en-safety.mp3": {
+    "language": "en",
+    "keys": [
+      "plainSafety"
+    ],
+    "transcript": "Check alarms, exits and safe heating. If there is immediate danger, call 911."
+  },
+  "audio-en-emergency.mp3": {
+    "language": "en",
+    "keys": [
+      "plainContacts"
+    ],
+    "transcript": "For immediate danger call 911. For city services call 311. For utility problems contact your provider."
+  },
+  "audio-en-rights.mp3": {
+    "language": "en",
+    "keys": [
+      "plainRights"
+    ],
+    "transcript": "Ask your utility about protections and payment plans. Rules and eligibility vary."
+  },
+  "audio-en-guide.mp3": {
+    "language": "en",
+    "keys": [
+      "plainGuide",
+      "plainHeap",
+      "plainOne",
+      "plainCon",
+      "plainEmp"
+    ],
+    "transcript": "There may be help paying bills or reducing energy costs. Ask the program whether you qualify. HEAP may help with heating costs. Ask if you qualify. One Shot Deal may help with overdue bills in an emergency. Ask if you qualify. Ask Con Edison about monthly bill discounts or a payment plan. EmPower+ may help make your home use less energy. Ask if you qualify."
+  },
+  "audio-en-install.mp3": {
+    "language": "en",
+    "keys": [
+      "plainInstall"
+    ],
+    "transcript": "Open the app online first. Add it to your home screen and check that it works offline."
+  },
+  "audio-en-about.mp3": {
+    "language": "en",
+    "keys": [
+      "plainAbout"
+    ],
+    "transcript": "Most tools work offline after setup. Calls and websites need a connection. This is not an emergency service."
+  },
+  "audio-en-test.mp3": {
+    "language": "en",
+    "keys": [
+      "voiceTestText"
+    ],
+    "transcript": "This is a voice test for Energy Without Barriers."
+  },
+  "audio-es-accessibility.mp3": {
+    "language": "es",
+    "keys": [
+      "plainAccess"
+    ],
+    "transcript": "Cambie cómo se ve o lee la app. Sus ajustes se guardan en este dispositivo si es posible."
+  },
+  "audio-es-emergency-mode.mp3": {
+    "language": "es",
+    "keys": [
+      "plainEmergency"
+    ],
+    "transcript": "Si su vida corre peligro, contacte al 911. Estas herramientas informan; no envían rescate."
+  },
+  "audio-es-disability.mp3": {
+    "language": "es",
+    "keys": [
+      "plainDisability"
+    ],
+    "transcript": "Planifique energía, movilidad y comunicación antes de una emergencia. Pida ayuda a una persona de confianza o proveedor."
+  },
+  "audio-es-calculator.mp3": {
+    "language": "es",
+    "keys": [
+      "plainCalc"
+    ],
+    "transcript": "Ingrese ingresos y facturas mensuales. El resultado muestra cuánto de sus ingresos se destina a energía."
+  },
+  "audio-es-navigator.mp3": {
+    "language": "es",
+    "keys": [
+      "plainNav"
+    ],
+    "transcript": "Elija su problema. Vea dónde pedir ayuda."
+  },
+  "audio-es-scripts.mp3": {
+    "language": "es",
+    "keys": [
+      "plainScripts"
+    ],
+    "transcript": "Elija idioma y situación. Lea o copie las palabras que necesita."
+  },
+  "audio-es-application.mp3": {
+    "language": "es",
+    "keys": [
+      "plainApplication"
+    ],
+    "transcript": "Reúna los documentos de esta lista. Pregunte al programa cuáles necesita antes de solicitar ayuda."
+  },
+  "audio-es-safety.mp3": {
+    "language": "es",
+    "keys": [
+      "plainSafety"
+    ],
+    "transcript": "Revise alarmas, salidas y calefacción segura. Si hay peligro inmediato, llame al 911."
+  },
+  "audio-es-emergency.mp3": {
+    "language": "es",
+    "keys": [
+      "plainContacts"
+    ],
+    "transcript": "Para peligro inmediato llame al 911. Para servicios municipales, al 311. Para problemas de energía, contacte a su proveedor."
+  },
+  "audio-es-rights.mp3": {
+    "language": "es",
+    "keys": [
+      "plainRights"
+    ],
+    "transcript": "Pregunte a su compañía sobre protecciones y planes de pago. Los requisitos varían."
+  },
+  "audio-es-guide.mp3": {
+    "language": "es",
+    "keys": [
+      "plainGuide",
+      "plainHeap",
+      "plainOne",
+      "plainCon",
+      "plainEmp"
+    ],
+    "transcript": "Puede haber ayuda para pagar facturas o reducir costos. Pregunte al programa si cumple los requisitos. HEAP puede ayudar con gastos de calefacción. Pregunte si reúne los requisitos. One Shot Deal puede ayudar con facturas atrasadas en una emergencia. Pregunte si reúne los requisitos. Pregunte a Con Edison por descuentos mensuales o un plan de pagos. EmPower+ puede ayudar a que su hogar consuma menos energía. Pregunte si reúne los requisitos."
+  },
+  "audio-es-install.mp3": {
+    "language": "es",
+    "keys": [
+      "plainInstall"
+    ],
+    "transcript": "Abra la app con internet primero. Añádala a su pantalla de inicio y compruebe que funciona sin conexión."
+  },
+  "audio-es-about.mp3": {
+    "language": "es",
+    "keys": [
+      "plainAbout"
+    ],
+    "transcript": "Tras la preparación, la mayoría de las herramientas funcionan sin internet. Las llamadas y sitios web requieren conexión. No es un servicio de emergencia."
+  },
+  "audio-es-test.mp3": {
+    "language": "es",
+    "keys": [
+      "voiceTestText"
+    ],
+    "transcript": "Esta es una prueba de voz de Energy Without Barriers."
+  }
+}

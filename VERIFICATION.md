@@ -1,3 +1,11 @@
+# v0.98.5 audio verification status
+
+No new emergency/legal claims added. Audio generated offline using eSpeak from existing English and Spanish plain-language source strings; emergency and city numbers expanded digit by digit for synthesis. No human review of pronunciation, source translation or recording intelligibility. The recordings are draft summaries, not substitutes for emergency services. Previous verification notes below are historical; no new comprehensive factual audit. Other six languages do not yet have prerecorded summaries.
+
+---
+
+## Previous release records (historical)
+
 v0.98.4: Mobile speech compatibility only. References: MDN getVoices (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices), localService (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService), voiceschanged (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/voiceschanged_event), and voice (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisUtterance/voice). Optional platform fallback may use online processing after explicit consent; previous local-only descriptions below refer to older releases. New UI translations are drafts. No new legal/safety audit.
 
 v0.98.3: practice-mode presentation change only; no new factual or translation verification. Existing draft and review limitations apply.

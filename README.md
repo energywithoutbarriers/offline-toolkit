@@ -1,3 +1,11 @@
+# v0.98.5 — Recorded audio fallback beta
+
+Deploy all 45 files at the existing GitHub Pages repository root. This release retains the existing speech synthesis tools and adds independent native MP3 players for 13 public plain-language section summaries in English and Spanish, plus one test recording per language (28 MP3 files). The other six languages retain device speech and show an explicitly English test clip. These synthetic recordings are draft accessibility aids, not certified translations or independently reviewed pronunciation. No personal plan, calculator result, or other user-supplied data is recorded. Online initial caching is required; audio may be lost if storage is cleared. On iPhone or Android, confirm v0.98.5, open Accessibility Center, play Recorded audio test, then try Recorded audio summary in an English or Spanish section. Test again after closing and reopening in airplane mode. Do not remove the installed app or clear data without exporting saved plans. Native audio controls and existing speech controls are separate. Full section and dynamic text still rely on existing speech synthesis. See AUDIO_TRANSCRIPTS.json for exact source text (911 and 311 are spoken digit by digit).
+
+---
+
+## Previous release records (historical)
+
 # Energy Without Barriers — NYC Offline Toolkit
 
 **v0.98.4 Mobile Read-Aloud Compatibility Beta · December 10, 2026**

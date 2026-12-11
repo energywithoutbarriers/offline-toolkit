@@ -1,3 +1,12 @@
+# v0.98.4 targeted mobile speech checks — December 10, 2026
+
+- All JavaScript files passed Node syntax checks. ZIP integrity checked.
+- 74 targeted Chromium assertions passed in an injected browser document with mocked speech and local storage: initialization, 13 section readers, eight language changes, missing local voice, explicit consent and decline, platform default path, local voice path, silent-end detection, calculator result and blocking the platform fallback for calculator results, and no recorded page exceptions.
+- The tests used simulated speech events and did not produce or verify audio. HTTP navigation to localhost was blocked (ERR_BLOCKED_BY_ADMINISTRATOR), so actual mobile Safari, iPhone home-screen mode, Android speech, deployed CSP, service worker activation and offline audio are not verified. No complete regression suite was rerun in this hotfix. Prior results below are historical, not new test counts.
+- Real-device acceptance: open the updated app online; set language to English; in Accessibility Center use Test local voice. If silent, tap Try phone/browser voice and consent to possible online processing of public text. Listen for the fixed test sentence. Repeat with a public guide paragraph and Korean, and test stopping, restarting, and returning to the app. Repeat in Safari and installed home-screen app, then Android. For offline testing, use the local voice option in airplane mode after caching; the platform fallback is not guaranteed offline. Confirm no plan, calculator results or custom interpreter text are passed to fallback. Never test real emergency calls.
+
+---
+
 # v0.98.3 Practice Mode Fix Beta — targeted test addendum
 
 Date: 2026-12-10. Base: v0.98.2 complete ZIP. Original simulation only updated an inline status; it succeeded in an injected Chromium test. The user-reported live failure was not reproduced. The new UI exposes a bordered confirmation panel with a mock number, translated success message, focus management and reset control. Neither control contains or invokes a telephone or SMS link. No emergency calls or messages were placed.

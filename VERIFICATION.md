@@ -1,3 +1,5 @@
+v0.98.4: Mobile speech compatibility only. References: MDN getVoices (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices), localService (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService), voiceschanged (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/voiceschanged_event), and voice (https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisUtterance/voice). Optional platform fallback may use online processing after explicit consent; previous local-only descriptions below refer to older releases. New UI translations are drafts. No new legal/safety audit.
+
 v0.98.3: practice-mode presentation change only; no new factual or translation verification. Existing draft and review limitations apply.
 
 v0.98.2 note: usability/read-aloud update; no new official-source or independent translation verification. New plain-language summaries are draft adaptations of existing resource guidance. Historical verification records below are retained.

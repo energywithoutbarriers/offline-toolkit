@@ -88,7 +88,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Every language. Every generation. Every home.",
   "title": "NYC Offline Toolkit",
   "subtitle": "Essential tools and resources for energy assistance, utility rights, language access and home safety.",
-  "version": "Version 0.98.3 beta · December 2026 · Draft translations and resource information; verify with official providers.",
+  "version": "Version 0.98.4 beta · December 2026 · Draft translations and resource information; verify with official providers.",
   "urgent": "For fire, suspected gas leaks, carbon monoxide or immediate danger, call 911 from a safe location.",
   "intro": "After initial online setup and successful caching, this toolkit works offline. No sign-in is required. Calls need telephone service; official websites and applications need internet. Verify information with providers.",
   "large": "Larger text",
@@ -409,7 +409,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Cada idioma. Cada generación. Cada hogar.",
   "title": "Herramientas sin conexión de NYC",
   "subtitle": "Recursos esenciales para asistencia energética, derechos, acceso lingüístico y seguridad en el hogar.",
-  "version": "Versión beta 0.98.3 · diciembre de 2026 · Traducciones e información preliminares; verifique con los organismos oficiales.",
+  "version": "Versión beta 0.98.4 · diciembre de 2026 · Traducciones e información preliminares; verifique con los organismos oficiales.",
   "urgent": "Ante incendio, posible fuga de gas, monóxido de carbono o peligro inmediato, llame al 911 desde un lugar seguro.",
   "intro": "Tras la configuración y descarga inicial, funciona sin internet. No requiere cuenta. Las llamadas necesitan servicio telefónico y los sitios y solicitudes oficiales, internet. Verifique la información.",
   "large": "Texto más grande",
@@ -730,7 +730,7 @@ const EWB_TRANSLATIONS = {
   "tag": "모든 언어. 모든 세대. 모든 가정.",
   "title": "뉴욕시 오프라인 지원 도구",
   "subtitle": "에너지 지원, 공공요금 권리, 언어 접근 및 가정 안전을 위한 필수 자료입니다.",
-  "version": "0.98.3 베타 · 2026년 12월 · 번역 및 자료는 검토 전 초안입니다. 공식 기관에 확인하세요.",
+  "version": "0.98.4 베타 · 2026년 12월 · 번역 및 자료는 검토 전 초안입니다. 공식 기관에 확인하세요.",
   "urgent": "화재, 가스 누출 의심, 일산화탄소 또는 즉각적 위험 시 안전한 곳에서 911에 전화하세요.",
   "intro": "온라인 초기 설정 및 저장이 완료되면 오프라인에서 작동합니다. 로그인은 필요 없습니다. 전화는 통신 서비스, 공식 사이트와 신청은 인터넷이 필요합니다. 기관에 정보를 확인하세요.",
   "large": "큰 글자",
@@ -1051,7 +1051,7 @@ const EWB_TRANSLATIONS = {
   "tag": "每种语言。每一代人。每个家庭。",
   "title": "纽约市离线工具包",
   "subtitle": "能源援助、公用事业权益、语言服务及居家安全的实用资源。",
-  "version": "0.98.3 测试版 · 2026年12月 · 翻译及资料为待核实草稿，请向官方机构确认。",
+  "version": "0.98.4 测试版 · 2026年12月 · 翻译及资料为待核实草稿，请向官方机构确认。",
   "urgent": "发生火灾、疑似燃气泄漏、一氧化碳或紧急危险时，请在安全地点拨打911。",
   "intro": "首次联网设置并成功缓存后即可离线使用。无需登录。打电话需要电话服务，官方网页和申请需要网络。请向机构核实信息。",
   "large": "放大文字",
@@ -1372,7 +1372,7 @@ const EWB_TRANSLATIONS = {
   "tag": "每種語言。每一代人。每個家庭。",
   "title": "紐約市離線工具包",
   "subtitle": "能源援助、公用事業權益、語言服務及家居安全的實用資源。",
-  "version": "0.98.3 測試版 · 2026年12月 · 翻譯及資料為待核實草稿，請向官方機構確認。",
+  "version": "0.98.4 測試版 · 2026年12月 · 翻譯及資料為待核實草稿，請向官方機構確認。",
   "urgent": "遇到火警、懷疑煤氣洩漏、一氧化碳或即時危險，請在安全地方致電911。",
   "intro": "首次上網設定並成功快取後即可離線使用。無需登入。打電話需要電話服務，官方網頁及申請需要網絡。請向機構核實資料。",
   "large": "放大文字",
@@ -1693,7 +1693,7 @@ const EWB_TRANSLATIONS = {
   "tag": "প্রতিটি ভাষা। প্রতিটি প্রজন্ম। প্রতিটি পরিবার।",
   "title": "নিউ ইয়র্ক সিটির অফলাইন টুলকিট",
   "subtitle": "জ্বালানি সহায়তা, ইউটিলিটি অধিকার, ভাষা সেবা ও বাড়ির নিরাপত্তার প্রয়োজনীয় উপকরণ।",
-  "version": "0.98.3 বেটা · ডিসেম্বর ২০২৬ · অনুবাদ ও তথ্য খসড়া; সরকারি সংস্থার কাছে যাচাই করুন।",
+  "version": "0.98.4 বেটা · ডিসেম্বর ২০২৬ · অনুবাদ ও তথ্য খসড়া; সরকারি সংস্থার কাছে যাচাই করুন।",
   "urgent": "আগুন, সন্দেহজনক গ্যাস লিক, কার্বন মনোক্সাইড বা তাৎক্ষণিক বিপদে নিরাপদ স্থান থেকে 911 নম্বরে ফোন করুন।",
   "intro": "প্রথমবার অনলাইনে সেটআপ ও সংরক্ষণ হলে অফলাইনে চলে। লগইন লাগে না। ফোনের জন্য ফোন সেবা, সরকারি সাইট ও আবেদনের জন্য ইন্টারনেট লাগে। তথ্য যাচাই করুন।",
   "large": "বড় লেখা",
@@ -2014,7 +2014,7 @@ const EWB_TRANSLATIONS = {
   "tag": "Каждый язык. Каждое поколение. Каждый дом.",
   "title": "Офлайн-справочник Нью-Йорка",
   "subtitle": "Основные ресурсы по энергопомощи, правам потребителей, языковой поддержке и безопасности дома.",
-  "version": "Версия 0.98.3 бета · декабрь 2026 · Черновые переводы и сведения; уточняйте у официальных организаций.",
+  "version": "Версия 0.98.4 бета · декабрь 2026 · Черновые переводы и сведения; уточняйте у официальных организаций.",
   "urgent": "При пожаре, подозрении на утечку газа, угарном газе или непосредственной опасности звоните 911 из безопасного места.",
   "intro": "После первой онлайн-настройки и сохранения работает без интернета. Вход не нужен. Для звонков нужна связь, для сайтов и заявлений — интернет. Уточняйте сведения.",
   "large": "Увеличить текст",
@@ -2335,7 +2335,7 @@ const EWB_TRANSLATIONS = {
   "tag": "كل لغة. كل جيل. كل منزل.",
   "title": "مجموعة أدوات نيويورك دون إنترنت",
   "subtitle": "موارد أساسية لمساعدات الطاقة وحقوق المرافق والخدمات اللغوية وسلامة المنزل.",
-  "version": "الإصدار التجريبي 0.98.3 · ديسمبر 2026 · ترجمات ومعلومات أولية؛ تحقق لدى الجهات الرسمية.",
+  "version": "الإصدار التجريبي 0.98.4 · ديسمبر 2026 · ترجمات ومعلومات أولية؛ تحقق لدى الجهات الرسمية.",
   "urgent": "عند الحريق أو الاشتباه بتسرب الغاز أو أول أكسيد الكربون أو خطر فوري، اتصل بـ 911 من مكان آمن.",
   "intro": "بعد الإعداد الأولي عبر الإنترنت والتخزين الناجح تعمل الأدوات دون اتصال. لا يلزم تسجيل الدخول. المكالمات تحتاج خدمة هاتفية والمواقع والطلبات الرسمية تحتاج الإنترنت. تحقق من المعلومات.",
   "large": "تكبير النص",
@@ -2569,3 +2569,13 @@ const EWB_TRANSLATIONS = {
   "plainEmp": "قد يساعد EmPower+ منزلك على استهلاك طاقة أقل. اسأل عن أهليتك."
  }
 };
+
+// Mobile speech UI: draft translations.
+Object.assign(EWB_TRANSLATIONS["en"], {"phoneVoice": "Try phone/browser voice", "voiceTest": "Test local voice", "voiceConsent": "This option may use an online speech service. Only public guide text will be read. Continue?", "voicePrivate": "This selection includes personal or interactive text. Use a local voice or select a public paragraph.", "voiceWait": "Waiting for audio to start…", "voicePlaying": "Audio started. Use Stop to end reading.", "voiceNoStart": "No audio start was reported. Try the phone/browser voice or your device’s screen reader.", "voiceTestText": "This is a voice test for Energy Without Barriers.", "aReadHint": "Read aloud prefers matching local voices. The optional phone/browser voice may use an online service; public text only, with permission. Offline audio is not guaranteed. Personal plans are never read.", "aNoVoice": "No matching local voice. Try the phone/browser voice for public text, or use your device’s screen reader.", "aFail": "Speech failed. Try the phone/browser voice or your device’s screen reader."});
+Object.assign(EWB_TRANSLATIONS["es"], {"phoneVoice": "Probar voz del teléfono o navegador", "voiceTest": "Probar voz local", "voiceConsent": "Esta opción puede usar un servicio de voz en línea. Solo leerá texto público de la guía. ¿Continuar?", "voicePrivate": "Esta selección contiene texto personal o interactivo. Use una voz local o seleccione un párrafo público.", "voiceWait": "Esperando que comience el audio…", "voicePlaying": "El audio comenzó. Pulse Detener para terminar.", "voiceNoStart": "No se detectó el inicio del audio. Pruebe la voz del teléfono o el lector de pantalla.", "voiceTestText": "Esta es una prueba de voz de Energy Without Barriers.", "aReadHint": "Se prefieren voces locales. La voz opcional del teléfono o navegador puede usar un servicio en línea, solo para texto público y con permiso. No se garantiza el audio sin conexión. Nunca se leen planes personales.", "aNoVoice": "No hay voz local compatible. Pruebe la voz del teléfono para texto público o el lector de pantalla.", "aFail": "Falló la lectura. Pruebe la voz del teléfono o el lector de pantalla."});
+Object.assign(EWB_TRANSLATIONS["ko"], {"phoneVoice": "휴대폰 또는 브라우저 음성으로 시도", "voiceTest": "기기 내 음성 테스트", "voiceConsent": "이 기능은 온라인 음성 서비스를 사용할 수 있습니다. 공개 안내문만 읽습니다. 계속하시겠습니까?", "voicePrivate": "개인 정보 또는 입력에 따라 달라지는 내용이 포함되어 있습니다. 기기 내 음성을 사용하거나 공개 안내 문단을 선택하세요.", "voiceWait": "음성 재생을 기다리는 중…", "voicePlaying": "음성 재생이 시작되었습니다. 중지 버튼으로 종료할 수 있습니다.", "voiceNoStart": "음성 시작이 확인되지 않았습니다. 휴대폰 음성 또는 화면 읽기 기능을 사용해 보세요.", "voiceTestText": "Energy Without Barriers의 음성 테스트입니다.", "aReadHint": "가능하면 해당 언어의 기기 내 음성을 사용합니다. 선택 사항인 휴대폰 또는 브라우저 음성은 동의한 경우 공개 안내문에 한해 온라인 서비스를 사용할 수 있습니다. 오프라인 음성은 보장되지 않으며 개인 계획은 읽지 않습니다.", "aNoVoice": "해당 언어의 기기 내 음성이 없습니다. 공개 안내문은 휴대폰 음성으로 시도하거나 화면 읽기 기능을 이용하세요.", "aFail": "음성 재생에 실패했습니다. 휴대폰 음성 또는 화면 읽기 기능을 이용하세요."});
+Object.assign(EWB_TRANSLATIONS["zh-Hans"], {"phoneVoice": "尝试手机或浏览器语音", "voiceTest": "测试本机语音", "voiceConsent": "此选项可能使用在线语音服务，仅朗读公开指南。继续吗？", "voicePrivate": "所选内容含个人或交互信息。请使用本机语音或选择公开段落。", "voiceWait": "正在等待音频开始…", "voicePlaying": "音频已开始。点击停止结束。", "voiceNoStart": "未检测到音频开始。请尝试手机语音或屏幕阅读器。", "voiceTestText": "这是 Energy Without Barriers 的语音测试。", "aReadHint": "优先使用匹配的本机语音。经同意，手机或浏览器语音可能使用在线服务，仅限公开文字。不保证离线音频，不朗读个人计划。", "aNoVoice": "没有匹配的本机语音。公开文字可尝试手机语音，或使用屏幕阅读器。", "aFail": "朗读失败。请尝试手机语音或屏幕阅读器。"});
+Object.assign(EWB_TRANSLATIONS["yue-Hant"], {"phoneVoice": "試用手機或瀏覽器語音", "voiceTest": "測試裝置內語音", "voiceConsent": "呢個選項可能使用網上語音服務，只會讀公開指南。繼續嗎？", "voicePrivate": "所選內容有個人或互動資料。請用裝置內語音或揀公開段落。", "voiceWait": "等候語音開始…", "voicePlaying": "語音已開始。撳停止結束。", "voiceNoStart": "未偵測到語音開始。請試用手機語音或屏幕閱讀器。", "voiceTestText": "呢個係 Energy Without Barriers 嘅語音測試。", "aReadHint": "優先用相應嘅裝置內語音。經同意，手機或瀏覽器語音可能用網上服務，只限公開文字。唔保證離線語音，唔會讀個人計劃。", "aNoVoice": "冇相應裝置內語音。公開文字可試用手機語音，或使用屏幕閱讀器。", "aFail": "朗讀失敗。請試用手機語音或屏幕閱讀器。"});
+Object.assign(EWB_TRANSLATIONS["bn"], {"phoneVoice": "ফোন বা ব্রাউজারের কণ্ঠ চেষ্টা করুন", "voiceTest": "স্থানীয় কণ্ঠ পরীক্ষা করুন", "voiceConsent": "এই বিকল্প অনলাইন কণ্ঠসেবা ব্যবহার করতে পারে। শুধু প্রকাশ্য নির্দেশিকা পড়বে। চালিয়ে যাবেন?", "voicePrivate": "নির্বাচিত লেখায় ব্যক্তিগত বা ইন্টারঅ্যাকটিভ তথ্য আছে। স্থানীয় কণ্ঠ বা প্রকাশ্য অনুচ্ছেদ বেছে নিন।", "voiceWait": "অডিও শুরু হওয়ার অপেক্ষায়…", "voicePlaying": "অডিও শুরু হয়েছে। বন্ধ করতে থামান চাপুন।", "voiceNoStart": "অডিও শুরু হওয়া শনাক্ত হয়নি। ফোনের কণ্ঠ বা স্ক্রিন রিডার চেষ্টা করুন।", "voiceTestText": "এটি Energy Without Barriers-এর কণ্ঠ পরীক্ষা।", "aReadHint": "প্রথমে মিল থাকা স্থানীয় কণ্ঠ ব্যবহার করা হয়। অনুমতি দিলে ফোন বা ব্রাউজারের কণ্ঠ শুধু প্রকাশ্য লেখার জন্য অনলাইন সেবা ব্যবহার করতে পারে। অফলাইন অডিও নিশ্চিত নয়। ব্যক্তিগত পরিকল্পনা পড়া হয় না।", "aNoVoice": "মিল থাকা স্থানীয় কণ্ঠ নেই। প্রকাশ্য লেখার জন্য ফোনের কণ্ঠ বা স্ক্রিন রিডার ব্যবহার করুন।", "aFail": "পড়া ব্যর্থ হয়েছে। ফোনের কণ্ঠ বা স্ক্রিন রিডার চেষ্টা করুন।"});
+Object.assign(EWB_TRANSLATIONS["ru"], {"phoneVoice": "Попробовать голос телефона или браузера", "voiceTest": "Проверить локальный голос", "voiceConsent": "Эта функция может использовать онлайн-сервис речи. Будет прочитан только публичный текст справки. Продолжить?", "voicePrivate": "Выбран личный или интерактивный текст. Используйте локальный голос или выберите публичный абзац.", "voiceWait": "Ожидание начала аудио…", "voicePlaying": "Аудио началось. Нажмите «Стоп» для завершения.", "voiceNoStart": "Начало аудио не обнаружено. Попробуйте голос телефона или экранный диктор.", "voiceTestText": "Это проверка голоса Energy Without Barriers.", "aReadHint": "Предпочтительны подходящие локальные голоса. С разрешения голос телефона или браузера может использовать онлайн-сервис только для публичного текста. Офлайн-аудио не гарантируется. Личные планы не читаются.", "aNoVoice": "Нет подходящего локального голоса. Для публичного текста попробуйте голос телефона или экранный диктор.", "aFail": "Не удалось прочитать. Попробуйте голос телефона или экранный диктор."});
+Object.assign(EWB_TRANSLATIONS["ar"], {"phoneVoice": "جرّب صوت الهاتف أو المتصفح", "voiceTest": "اختبر الصوت المحلي", "voiceConsent": "قد يستخدم هذا الخيار خدمة صوتية عبر الإنترنت. سيقرأ النص العام للدليل فقط. هل تريد المتابعة؟", "voicePrivate": "يتضمن الاختيار نصًا شخصيًا أو تفاعليًا. استخدم صوتًا محليًا أو اختر فقرة عامة.", "voiceWait": "في انتظار بدء الصوت…", "voicePlaying": "بدأ الصوت. اضغط إيقاف لإنهاء القراءة.", "voiceNoStart": "لم يُرصد بدء الصوت. جرّب صوت الهاتف أو قارئ الشاشة.", "voiceTestText": "هذا اختبار صوتي لمبادرة Energy Without Barriers.", "aReadHint": "تُفضّل الأصوات المحلية المطابقة. قد يستخدم صوت الهاتف أو المتصفح خدمة عبر الإنترنت للنص العام فقط وبعد الموافقة. الصوت دون اتصال غير مضمون. لا تُقرأ الخطط الشخصية.", "aNoVoice": "لا يتوفر صوت محلي مطابق. جرّب صوت الهاتف للنص العام أو قارئ الشاشة.", "aFail": "تعذرت القراءة. جرّب صوت الهاتف أو قارئ الشاشة."});
